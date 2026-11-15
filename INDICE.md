@@ -40,14 +40,17 @@ Febbraio 1994 - Dicembre 1997». Solo titoli e date.
 
 | anno | titolo | date |
 |---|---|---|
-| 1994 | L'IMPRUMESE | febbraio |
+| 1994 | [L'IMPRUMESE](https://www.youtube.com/watch?v=nwCYwToBDrw) | febbraio |
 | 1995 | DUE DOZZINE DI ROSE SCARLATTE | 6-7-8 gennaio |
-| 1995 | QUEL SIMPATICO COMMENDATORE | 24/25/26 febbraio, 3/4/5 marzo |
-| 1995 | SUCH E AMLON LA SO STAGION | 3-4-9-10-11 giugno |
+| 1995 | [QUEL SIMPATICO COMMENDATORE](https://www.youtube.com/watch?v=Gg0KwEy_QA0) | 24/25/26 febbraio, 3/4/5 marzo |
+| 1995 | [SUCH E AMLON LA SO STAGION](https://www.youtube.com/watch?v=zBU1bhktqZI) | 3-4-9-10-11 giugno |
 | 1996 | LA BANDA AD SAN VALENTIN | 10-11-12-18-19 maggio |
 | 1996 | TERRA PROMESSA | 28-29 settembre |
 | 1997 | TREDICI A TAVOLA | 17-18-19-25 gennaio |
 | 1997 | AL PARADIS AL PO' SPICIE' | 6-7-13-20 dicembre |
+
+Titoli linkati: video sul canale
+[Compagnia Teatrale Gravellonese](https://www.youtube.com/@compagniateatralegravellon7214).
 
 Foto: `documenti/1994-1997_riepilogo_pag1.jpg`, `documenti/1994-1997_riepilogo_pag2.jpg`.
 OCR: `documenti/ocr/fulltext.md`; trascrizione verificata: `documenti/ocr/trascrizione.md`.
@@ -62,6 +65,6 @@ OCR: `documenti/ocr/fulltext.md`; trascrizione verificata: `documenti/ocr/trascr
 - Prezzi: L. 4.000 (1984) → L. 10.000–12.000 (anni '90) → €6–7 (anni 2000).
 - Foto `...170440003.jpg` e `...171155454.jpg`: bacheche con locandine + foto di scena (ballerine, costumi).
 - Da chiedere a Matteo: anno di Una moglie con i baffi (bacheca); autori dei dialettali anonimi (Süch, Imprumesa, Bandë, Paradis); gli altri 4 autori dei «5 autori».
-- Show mancante (segnalato 23/10/2026): **Topi d'Albergo** (regia Daniele Polato), tra Magnacan (2005) e Il Letto ovale (2009). Locandina in arrivo; scheda da completare (autore, date, foto).
+- Show mancante (segnalato 23/10/2026): **Topi d'Albergo** (regia Daniele Polato, autore Giuseppe Barbavara), tra Magnacan (2005) e Il Letto ovale (2009). Inserito nel sito (n. 12) senza locandina; restano da completare le date.
 - Show non presente nella tabella delle locandine: **Terra Promessa**, 28-29 settembre 1996 (dal riepilogo dattiloscritto 1994–1997). Manca la locandina.
 - Date discordanti tra riepilogo dattiloscritto e locandine: Due dozzine di rose scarlatte (riepilogo 6-7-8 gennaio 1995 / locandina 21-22 ott 1995); Al paradis al pö spicié (riepilogo 6-7-13-20 dicembre 1997 / bacheca 6-7-8-13-14-20 dicembre 1997). Da sciogliere.
