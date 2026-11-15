@@ -1,7 +1,7 @@
 # Riepilogo spettacoli teatrali, febbraio 1994 – dicembre 1997
 
-Trascrizione verificata a vista sulle foto `1994-1997_riepilogo_pag1.jpg` e
-`1994-1997_riepilogo_pag2.jpg` (15/11/2026). Solo titoli e date.
+Trascrizione verificata a vista sulle foto del 15/11/2026 (originali in
+`documenti/`, solo uso di lavoro, non pubblicati). Solo titoli e date.
 
 ## Pagina 1 — «Riepilogo spettacoli teatrali effettuati nel periodo Febbraio 1994 - Dicembre 1997»
 

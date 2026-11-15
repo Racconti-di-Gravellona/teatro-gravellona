@@ -52,7 +52,7 @@ Febbraio 1994 - Dicembre 1997». Solo titoli e date.
 Titoli linkati: video sul canale
 [Compagnia Teatrale Gravellonese](https://www.youtube.com/@compagniateatralegravellon7214).
 
-Foto: `documenti/1994-1997_riepilogo_pag1.jpg`, `documenti/1994-1997_riepilogo_pag2.jpg`.
+Foto: in `documenti/` (solo uso di lavoro, non pubblicate, escluse da git).
 OCR: `documenti/ocr/fulltext.md`; trascrizione verificata: `documenti/ocr/trascrizione.md`.
 
 ## Note
