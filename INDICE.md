@@ -33,6 +33,25 @@ Canale YouTube: `https://www.youtube.com/@compagniateatralegravellon7214` (id `U
 | 16 | FESTIVAL DELLA CANZONE – tabellone foto | — | 8 mag 2010 | — | `...170430357.jpg` | no |
 | 17 | A PIEDI NUDI NEL PARCO (commedia di Neil Simon, adatt. a Milano) | Neil Simon | sab h 21 + dom h 16 (articolo fotografato il 29-9-2016; quasi certamente 1–2 ott 2016, da confermare) | Anna Stefania Corniani | `...082751115.jpg` (ritaglio Weekend/Provincia Pavese) | no |
 
+## Riepilogo spettacoli 1994–1997 (dattiloscritto, foto 15/11/2026)
+
+Elenco dattiloscritto «Riepilogo spettacoli teatrali effettuati nel periodo
+Febbraio 1994 - Dicembre 1997». Solo titoli e date.
+
+| anno | titolo | date |
+|---|---|---|
+| 1994 | L'IMPRUMESE | febbraio |
+| 1995 | DUE DOZZINE DI ROSE SCARLATTE | 6-7-8 gennaio |
+| 1995 | QUEL SIMPATICO COMMENDATORE | 24/25/26 febbraio, 3/4/5 marzo |
+| 1995 | SUCH E AMLON LA SO STAGION | 3-4-9-10-11 giugno |
+| 1996 | LA BANDA AD SAN VALENTIN | 10-11-12-18-19 maggio |
+| 1996 | TERRA PROMESSA | 28-29 settembre |
+| 1997 | TREDICI A TAVOLA | 17-18-19-25 gennaio |
+| 1997 | AL PARADIS AL PO' SPICIE' | 6-7-13-20 dicembre |
+
+Foto: `documenti/1994-1997_riepilogo_pag1.jpg`, `documenti/1994-1997_riepilogo_pag2.jpg`.
+OCR: `documenti/ocr/fulltext.md`; trascrizione verificata: `documenti/ocr/trascrizione.md`.
+
 ## Note
 
 - YouTube (verifica 12/10/2026, 5 video sul canale): già presenti nn. 1, 2, 3, 4, 11. Mancano: Vita da ladri (Barbavara!), Letto ovale, Due dozzine, Bandë, Tredici a tavola, Al paradis, Non ti conosco più, Moglie con i baffi ×2, Festival canzone, A piedi nudi nel parco.
@@ -44,3 +63,5 @@ Canale YouTube: `https://www.youtube.com/@compagniateatralegravellon7214` (id `U
 - Foto `...170440003.jpg` e `...171155454.jpg`: bacheche con locandine + foto di scena (ballerine, costumi).
 - Da chiedere a Matteo: anno di Una moglie con i baffi (bacheca); autori dei dialettali anonimi (Süch, Imprumesa, Bandë, Paradis); gli altri 4 autori dei «5 autori».
 - Show mancante (segnalato 23/10/2026): **Topi d'Albergo** (regia Daniele Polato), tra Magnacan (2005) e Il Letto ovale (2009). Locandina in arrivo; scheda da completare (autore, date, foto).
+- Show non presente nella tabella delle locandine: **Terra Promessa**, 28-29 settembre 1996 (dal riepilogo dattiloscritto 1994–1997). Manca la locandina.
+- Date discordanti tra riepilogo dattiloscritto e locandine: Due dozzine di rose scarlatte (riepilogo 6-7-8 gennaio 1995 / locandina 21-22 ott 1995); Al paradis al pö spicié (riepilogo 6-7-13-20 dicembre 1997 / bacheca 6-7-8-13-14-20 dicembre 1997). Da sciogliere.

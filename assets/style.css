@@ -131,6 +131,31 @@ h2:focus {
     max-width: 60em
 }
 
+table.elenco {
+    border-collapse: collapse;
+    margin: .8em 0;
+    background: #fff;
+    border: 1px solid #ddd;
+    font-size: .92em
+}
+
+table.elenco th,
+table.elenco td {
+    border-bottom: 1px solid #eee;
+    padding: .35em .7em;
+    text-align: left;
+    vertical-align: top
+}
+
+table.elenco th {
+    background: #f2efe6;
+    font-weight: bold
+}
+
+table.elenco tr:last-child td {
+    border-bottom: 0
+}
+
 .linkfoto {
     background: #fff;
     border: 1px solid #ddd;
