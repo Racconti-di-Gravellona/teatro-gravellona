@@ -1,0 +1,42 @@
+{
+  "id": "due-dozzine-1995",
+  "layout": "semplice",
+  "colori": { "sfondo": "#8c2b23", "testo": "#f6efe1" },
+  "teatro": "SAN FAUSTINO",
+  "luogo": "Gravellona Lomellina",
+  "data": "21 - 22 ottobre 1995",
+  "ora": "ore 21.15",
+  "compagnia": ["Compagnia", "Teatrale", "Gravellonese"],
+  "presenta": "presenta",
+  "titolo": { "righe": ["Due dozzine", "Rose scarlatte"], "coda": "di" },
+  "autore": "di Aldo De Benedetti",
+  "descrizione": "Commedia brillante in tre atti",
+  "blocchi": [
+    {
+      "tipo": "cast",
+      "etichetta": "Sul palcoscenico:",
+      "bordo": true,
+      "stile": "diagonale",
+      "voci": ["Cinzia **Caputo**", "Pia **Delfini**", "Emanuele **Moretto**", "Marco **Slanzi**"]
+    },
+    { "tipo": "filo" },
+    { "tipo": "regia", "prima": "Regia di", "nome": "Nando Carnevale", "attaccata": true },
+    { "tipo": "filo" },
+    {
+      "tipo": "tecnici",
+      "etichetta": "Dietro le quinte:",
+      "colonne": 2,
+      "voci": ["Enzio **Stangalino**", "Gianluca **Bussola**", "Gianna **Combi**", "Fabrizio **Cedrino**"]
+    }
+  ],
+  "scheda": {
+    "spettacolo": "Due dozzine di rose scarlatte — commedia brillante in tre atti",
+    "autore": "Aldo De Benedetti",
+    "compagnia": "Compagnia Teatrale Gravellonese",
+    "regia": "Nando Carnevale",
+    "date": "21 – 22 ottobre 1995, ore 21.15",
+    "dubbio": "Il riepilogo dattiloscritto 1994–1997 riporta invece 6-7-8 gennaio 1995",
+    "teatro": "Teatro San Faustino, Gravellona Lomellina",
+    "locandina": "Foto di bacheca <code>IMG_20230320_170833669.jpg</code>"
+  }
+}

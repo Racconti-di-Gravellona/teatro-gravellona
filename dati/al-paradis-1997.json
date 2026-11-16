@@ -1,0 +1,59 @@
+{
+  "id": "al-paradis-1997",
+  "layout": "fitto",
+  "colori": { "sfondo": "#f3ead2", "testo": "#1f3f7a" },
+  "teatro": "SAN FAUSTINO",
+  "luogo": "Gravellona Lomellina",
+  "data": "6-7-8-13-14-20 dicembre '97",
+  "ora": "ore 21.15",
+  "compagnia": ["Compagnia", "Teatrale", "Gravellonese"],
+  "presenta": "presenta",
+  "titolo": { "righe": ["Al Paradis", "al pö spiciè"], "largo": true },
+  "descrizione": "Scherzo comico dialettale in due atti",
+  "blocchi": [
+    { "tipo": "filo" },
+    {
+      "tipo": "cast",
+      "etichetta": "Sul palcoscenico:",
+      "stile": "colonne",
+      "gruppi": [
+        ["**Barbè** Angelo", "**Delfini** Pia", "**Slanzi** Marco", "**Garza** Stefano", "**Bevilacqua** Elisabetta", "**Bergantin** Valeria"],
+        ["**Cedrino** Fabrizio", "**Desantis** Giandomenico", "**Stangalino** Enzio", "**Portarena** Maria Teresa", "**Desantis** Ilaria", "**Caputo** Laura"],
+        ["**Chittoglio** Dino", "**Megazzini** Matteo", "**Cedrino** Emanuele", "**Mainino** Elena", "**Piana** Elisabetta", "**Desantis** Elena"]
+      ]
+    },
+    { "tipo": "filo" },
+    { "tipo": "regia", "prima": "Regia di:", "nome": "Nando Carnevale" },
+    { "tipo": "filo" },
+    {
+      "tipo": "tecnici",
+      "colonne": 2,
+      "voci": [
+        { "chi": "Audio e musica", "cosa": "Costanza **Viti** · Gianluca **Bussola**" },
+        { "chi": "Tecnico luci", "cosa": "Gilberto **Vescovo**" },
+        { "chi": "Coreografia", "cosa": "Laura **Cattaneo** · Fabrizio **Pio**" },
+        { "chi": "Scenografie", "cosa": "Donato **Melito**" },
+        { "chi": "Parrucchiere e trucco", "cosa": "Gianna **Combi** · Stefania **Bevilacqua**" },
+        { "chi": "Costumi", "cosa": "Ilaria e Barbara **Bologna**" }
+      ]
+    },
+    { "tipo": "filo" },
+    {
+      "tipo": "fornitore",
+      "righe": [
+        "I costumi di scena sono stati forniti dalla ditta:",
+        "**B.I.G.** di Bologna Barbara",
+        "Gravellona — Via Circonvallazione 7 — Tel. (0381) 650209"
+      ]
+    }
+  ],
+  "scheda": {
+    "spettacolo": "Al Paradis al pö spiciè — scherzo comico dialettale in due atti",
+    "compagnia": "Compagnia Teatrale Gravellonese",
+    "regia": "Nando Carnevale",
+    "date": "6 – 7 – 8 – 13 – 14 – 20 dicembre 1997, ore 21.15",
+    "dubbio": "Il riepilogo dattiloscritto 1994–1997 indica 6-7-13-20 dicembre: le sei date sono confermate dal volantino sulla costa della cassetta VHS",
+    "teatro": "Teatro San Faustino, Gravellona Lomellina — ingresso L. 10.000 (dalla copertina della cassetta)",
+    "locandina": "Foto di bacheca <code>IMG_20230320_170656375.jpg</code>"
+  }
+}

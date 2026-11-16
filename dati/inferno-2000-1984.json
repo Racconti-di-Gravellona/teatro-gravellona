@@ -1,0 +1,168 @@
+{
+  "id": "inferno-2000-1984",
+  "layout": "fitto",
+  "colori": {
+    "sfondo": "#79c46f",
+    "testo": "#2a1d10"
+  },
+  "prefisso": "Cinema teatro",
+  "teatro": "SAN FAUSTINO",
+  "luogo": "Gravellona",
+  "sottotitolo": "Polisportiva Gravellonese",
+  "data": "sabato 28 aprile ore 21,15<br>domenica 29 aprile ore 21,15",
+  "anno": "1984",
+  "nastro": false,
+  "titolo": {
+    "righe": [
+      "Inferno 2000"
+    ],
+    "stile": "cond"
+  },
+  "blocchi": [
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "testo",
+      "forte": true,
+      "maiuscolo": true,
+      "corpo": 1.25,
+      "testo": "La Compagnia Teatrale Gravellonese"
+    },
+    {
+      "tipo": "testo",
+      "forte": true,
+      "maiuscolo": true,
+      "corpo": 1.35,
+      "testo": "«Dal Tumbon»"
+    },
+    {
+      "tipo": "testo",
+      "forte": true,
+      "maiuscolo": true,
+      "corpo": 1.0,
+      "testo": "Ripropone un grande successo"
+    },
+    {
+      "tipo": "testo",
+      "corpo": 0.95,
+      "righe": [
+        "Operetta rivista super brillante",
+        "in due tempi"
+      ]
+    },
+    {
+      "tipo": "personaggi",
+      "etichetta": "Personaggi ed interpreti",
+      "colonne": 1,
+      "voci": [
+        {
+          "chi": "Lucifero",
+          "cosa": "**Stangalino** Enzio"
+        },
+        {
+          "chi": "Dante Alighieri",
+          "cosa": "**Carnevale** Nando"
+        },
+        {
+          "chi": "Battista (guida di Dante)",
+          "cosa": "**Mainino** Gianni"
+        },
+        {
+          "chi": "Maestro di cerimonie",
+          "cosa": "De Santis Giandomenico"
+        },
+        {
+          "chi": "Cerbero",
+          "cosa": "**Palladini** Achille"
+        },
+        {
+          "chi": "Caronte",
+          "cosa": "**Travaglino** Rino"
+        },
+        {
+          "chi": "Tranquillini",
+          "cosa": "**Barbè** Angelo"
+        },
+        {
+          "chi": "Famator",
+          "cosa": "**Slanzi** Marco"
+        },
+        {
+          "chi": "Giornalaio",
+          "cosa": "**Belotti** Sergio"
+        },
+        {
+          "chi": "Fattorino",
+          "cosa": "**Pazzi** Emilio"
+        },
+        {
+          "chi": "Anime dannate",
+          "cosa": "**Chittoglio** Dino e<br>**Cavallazzi** Stefano"
+        }
+      ]
+    },
+    {
+      "tipo": "testo",
+      "forte": true,
+      "corpo": 0.95,
+      "testo": "8 diavolini",
+      "maiuscolo": true
+    },
+    {
+      "tipo": "testo",
+      "corpo": 0.95,
+      "testo": "Accompagnamento musicale: al pianoforte M.to Giulio **Travaglino**"
+    },
+    {
+      "tipo": "regia",
+      "prima": "Regia di:",
+      "nome": "Sempio Mario"
+    },
+    {
+      "tipo": "tecnici",
+      "colonne": 1,
+      "disposizione": "tabella",
+      "voci": [
+        {
+          "chi": "Aiuto regista",
+          "cosa": "**Rovaria** Giacomo"
+        },
+        {
+          "chi": "Scenografie",
+          "cosa": "**Melito** Donato"
+        },
+        {
+          "chi": "Tecnico luci",
+          "cosa": "**Vescovo** Gilberto"
+        },
+        {
+          "chi": "Tecnico audio",
+          "cosa": "**Travaglino** Carlo Alberto e Faustino"
+        },
+        {
+          "chi": "Coreografie",
+          "cosa": "**Ferri** Gianna · **Magnaghi** M. Antonietta"
+        },
+        {
+          "chi": "",
+          "cosa": "**Omodeo Sale'** Ivana"
+        }
+      ]
+    },
+    {
+      "tipo": "prevendita",
+      "aCapo": true,
+      "sinistra": "Prenotazione biglietti presso portineria **Casa Barbavara**",
+      "prezzo": "Posto unico L. 4.000"
+    }
+  ],
+  "scheda": {
+    "spettacolo": "Inferno 2000 — operetta rivista super brillante in due tempi",
+    "compagnia": "Compagnia Teatrale Gravellonese «Dal Tumbon»",
+    "regia": "Sempio Mario",
+    "date": "sabato 28 e domenica 29 aprile 1984, ore 21.15",
+    "teatro": "Cinema Teatro San Faustino, Gravellona Lomellina — Polisportiva Gravellonese, posto unico L. 4.000",
+    "locandina": "Foto di bacheca <code>IMG_20230320_171837835.jpg</code> — stampa TIPOLITO Commerciale Vigevano"
+  }
+}

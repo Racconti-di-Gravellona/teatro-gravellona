@@ -1,0 +1,69 @@
+{
+  "id": "la-bande-1996",
+  "layout": "fitto",
+  "colori": { "sfondo": "#f2c33c", "testo": "#241d12" },
+  "teatro": "SAN FAUSTINO",
+  "luogo": "Gravellona Lomellina",
+  "data": "10-11-12-18-19 maggio 1996",
+  "ora": "ore 21.15",
+  "compagnia": ["Compagnia", "Teatrale", "Gravellonese"],
+  "presenta": "presenta",
+  "titolo": { "righe": ["La Bandë ad San Valentin"] },
+  "descrizione": "Quasi musical comico dialettale in due atti",
+  "blocchi": [
+    { "tipo": "filo" },
+    {
+      "tipo": "cast",
+      "etichetta": "Sul palcoscenico:",
+      "stile": "colonne",
+      "sfalsate": true,
+      "gruppi": [
+        ["Ilaria **Abbradi**", "Angelo **Barbè**", "Fabrizio **Cedrino**", "Dino **Chittoglio**"],
+        ["Pia **Delfini**", "Giandomenico **De Santis**", "Alessandro **Fasoli**"],
+        ["Francesco **Nipoti**", "Marco **Slanzi**", "Samuele **Spina**", "Enzio **Stangalino**"]
+      ]
+    },
+    { "tipo": "riga", "testo": "**I giovani:** Moreno **Barbè** · Emanuele e Mirko **Cedrino** · Eros **Pezzini**" },
+    { "tipo": "riga", "testo": "**Il balletto del Centro Arte Sport di Cassolnovo**" },
+    { "tipo": "riga", "testo": "**I ballerini di liscio:** Elena **Casaro** · Rossana **Fassina** · Simona **Baldo** · Andrea **Baccaro** · Giovanni **Di Grande** · Fabrizio **Cedrino**" },
+    { "tipo": "filo" },
+    { "tipo": "regia", "prima": "Regia:", "nome": "Nando Carnevale", "poi": "ed **Enzio Stangalino**" },
+    { "tipo": "filo" },
+    {
+      "tipo": "tecnici",
+      "etichetta": "Dietro le quinte:",
+      "colonne": 3,
+      "voci": [
+        { "chi": "Tecnico audio e musica", "cosa": "Gianluca **Bussola**" },
+        { "chi": "Tecnico luci", "cosa": "Gilberto **Vescovo**" },
+        { "chi": "Scenografie", "cosa": "Donato **Melito**" },
+        { "chi": "Coreografie balletti", "cosa": "Laura e Fabrizio" },
+        { "chi": "Truccatrici", "cosa": "Elisabetta e Gianna" },
+        { "chi": "Sarte costumiste", "cosa": "Anna **Ferri** · Ada **Sartori** · Pierina **Malandra**" }
+      ]
+    },
+    { "tipo": "riga", "testo": "Siparista e fotografo di scena: Maurizio **Zambelli**" },
+    { "tipo": "filo" },
+    {
+      "tipo": "fornitore",
+      "righe": [
+        "I costumi sono stati gentilmente forniti dalla Parrocchia B. V. Addolorata di Vigevano",
+        "Collaborazione audio delle: **Studio 29** di Enzo Giuffrè — Corso Milano 5, Vigevano"
+      ]
+    },
+    {
+      "tipo": "prevendita",
+      "sinistra": "Prevendita biglietti presso<br>distributore carburanti **Carnevale**",
+      "prezzo": "Posto unico L. 12.000"
+    }
+  ],
+  "scheda": {
+    "spettacolo": "La Bandè ad San Valentin — quasi musical comico dialettale in due atti",
+    "compagnia": "Compagnia Teatrale Gravellonese",
+    "regia": "Nando Carnevale ed Enzio Stangalino",
+    "date": "10 – 11 – 12 – 18 – 19 maggio 1996, ore 21.15",
+    "dubbio": "Confermate dal volantino riprodotto sulla costa della cassetta VHS (1996, 112 min)",
+    "teatro": "Teatro San Faustino, Gravellona Lomellina — posto unico L. 12.000",
+    "locandina": "Foto di bacheca <code>IMG_20230320_170544271.jpg</code>"
+  }
+}

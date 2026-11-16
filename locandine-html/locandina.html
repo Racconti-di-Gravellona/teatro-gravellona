@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Locandina — Compagnia Teatrale Gravellonese</title>
+  <meta name="description" content="Ricostruzione tipografica delle locandine della Compagnia Teatrale Gravellonese, in formato stampabile.">
+  <link rel="stylesheet" href="../assets/locandina.css">
+  <style>
+    /* formato del foglio: lato lungo 297 mm, lato corto 232 mm.
+       Si può cambiare da qui per tutte le locandine, oppure nel JSON
+       con la chiave "formato": {"latoLungo": 297, "latoCorto": 232}. */
+    @page {
+      size: 232mm 297mm;
+      margin: 0
+    }
+
+    .errore {
+      max-width: 34em;
+      margin: 4em auto;
+      font-size: .95em;
+      line-height: 1.6;
+      color: #e8e2d6
+    }
+
+    .errore code {
+      color: #e5b98a
+    }
+  </style>
+</head>
+
+<body>
+
+  <noscript>
+    <p class="errore">Questa pagina compone la locandina leggendo un file JSON: serve JavaScript.</p>
+  </noscript>
+
+  <article class="locandina" id="foglio" hidden></article>
+
+  <section class="scheda" id="scheda" hidden></section>
+
+  <script>
+    // ---------------------------------------------------------------- utilità
+    const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    // **grassetto** -> <b>; <br> restituito come a capo
+    const md = s => esc(s)
+      .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+      .replace(/&lt;br\s*\/?&gt;/gi, '<br>');
+
+    const parametri = new URLSearchParams(location.search);
+    const id = parametri.get('p');
+    const solo = parametri.has('solo');
+
+    const foglio = document.getElementById('foglio');
+    const scheda = document.getElementById('scheda');
+
+    function el(tag, classe, html) {
+      const n = document.createElement(tag);
+      if (classe) n.className = classe;
+      if (html != null) n.innerHTML = html;
+      return n;
+    }
+
+    // ---------------------------------------------------------------- nastro
+    async function nastro(righe) {
+      const svg = await (await fetch('../assets/nastro-compagnia.svg')).text();
+      const d = svg.match(/<path[^>]*\sd="([^"]+)"/s)[1];
+      const figura = el('div', 'nastro');
+      figura.innerHTML =
+        '<svg class="disegno" viewBox="0 70.3 209.3 135.5" fill="currentColor" aria-hidden="true">' +
+        '<path d="' + d + '"></path></svg>' +
+        '<p class="titolare">' + righe.map(esc).join('<br>') + '</p>';
+      return figura;
+    }
+
+    // ---------------------------------------------------------------- blocchi
+    function bloccoCast(b) {
+      const sezione = el('section', 'ruolo');
+      if (b.etichetta) sezione.appendChild(el('p', 'etichetta' + (b.bordo ? ' bloccata' : ''), md(b.etichetta)));
+
+      if (b.stile === 'diagonale') {
+        const ul = el('ul', 'nomi diagonali');
+        (b.voci || []).forEach(v => ul.appendChild(el('li', null, md(v))));
+        sezione.appendChild(ul);
+      } else {
+        const div = el('div', 'colonne' + (b.sfalsate ? ' sfalsate' : ''));
+        (b.gruppi || [b.voci || []]).forEach(g => {
+          const ul = el('ul');
+          g.forEach(v => ul.appendChild(el('li', null, md(v))));
+          div.appendChild(ul);
+        });
+        if (b.voci) {
+          const ul = el('ul');
+          b.voci.forEach(v => ul.appendChild(el('li', null, md(v))));
+          div.appendChild(ul);
+        }
+        sezione.appendChild(div);
+      }
+      return sezione;
+    }
+
+    function bloccoTestata(b) {
+      const d = b.dati || b;
+      const testata = el('header', 'testata');
+      testata.appendChild(el('p', 'teatro',
+        esc(d.prefisso || 'Teatro') + ' <span class="nome">\u201c' + esc(d.teatro) + '\u201d</span>'));
+      testata.appendChild(el('p', 'luogo', '— ' + esc(d.luogo) + ' —'));
+      if (d.sottotitolo) testata.appendChild(el('p', 'sottotitolo', esc(d.sottotitolo)));
+      return testata;
+    }
+
+    // personaggi ed interpreti: coppia personaggio / attore
+    function bloccoPersonaggi(b) {
+      const sezione = el('section', 'ruolo');
+      if (b.etichetta) sezione.appendChild(el('p', 'etichetta' + (b.bordo ? ' bloccata' : ''), md(b.etichetta)));
+
+      const griglia = el('div', 'personaggi' + (b.colonne === 1 ? ' uno' : ''));
+      (b.voci || []).forEach(v => {
+        const c = el('div');
+        c.appendChild(el('span', 'chi', md(v.chi || '')));
+        c.appendChild(el('span', 'cosa', md(v.cosa || '')));
+        griglia.appendChild(c);
+      });
+      sezione.appendChild(griglia);
+      return sezione;
+    }
+
+    // riga di testo libera (auguri, intestazioni, accompagnamento musicale)
+    const classiTesto = b => [
+      'testo-libero',
+      b.allinea || 'centro',
+      b.font || 'sans',
+      b.forte ? 'forte' : '',
+      b.maiuscolo ? 'maiuscolo' : '',
+      b.spaziato ? 'spaziato' : ''
+    ].filter(Boolean).join(' ');
+
+    function bloccoTesto(b) {
+      const p = el('p', classiTesto(b), (b.righe ? b.righe.map(md).join('<br>') : md(b.testo || '')));
+      if (b.corpo) p.style.fontSize = b.corpo + 'em';
+      return p;
+    }
+
+    function bloccoRegia(b) {
+      const sezione = el('section', 'regia' + (b.attaccata ? ' attaccata' : ''));
+      sezione.appendChild(el('p', null,
+        esc(b.prima || 'Regia di') + ' <b>' + esc(b.nome) + '</b>' + (b.poi ? ' ' + md(b.poi) : '')));
+      return sezione;
+    }
+
+    function bloccoTecnici(b) {
+      const sezione = el('section', 'tecnici');
+      if (b.etichetta) sezione.appendChild(el('p', 'etichetta', md(b.etichetta)));
+      const primo = (b.voci && b.voci[0]) || null;
+
+      if (primo && typeof primo === 'object') {
+        const griglia = el('div', 'coppie ' + ({ 1: 'uno', 3: 'tre' }[b.colonne] || 'due') +
+          (b.disposizione === 'tabella' ? ' tabella' : ''));
+        b.voci.forEach(v => {
+          const c = el('div');
+          c.appendChild(el('span', 'chi', md(v.chi || '')));
+          c.appendChild(el('span', 'cosa', md(v.cosa || '')));
+          griglia.appendChild(c);
+        });
+        sezione.appendChild(griglia);
+      } else {
+        const ul = el('ul', 'nomi');
+        (b.voci || []).forEach(v => ul.appendChild(el('li', null, md(v))));
+        sezione.appendChild(ul);
+      }
+      return sezione;
+    }
+
+    function bloccoFornitore(b) {
+      const sezione = el('section', 'fornitore');
+      (b.righe || []).forEach(r => sezione.appendChild(el('p', null, md(r))));
+      return sezione;
+    }
+
+    function bloccoPrevendita(b) {
+      const sezione = el('section', 'prevendita' + (b.aCapo ? ' a-capo' : ''));
+      sezione.appendChild(el('p', null, md(b.sinistra || '')));
+      if (b.prezzo) sezione.appendChild(el('p', 'prezzo', md(b.prezzo)));
+      return sezione;
+    }
+
+    const tipi = {
+      filo: () => el('div', 'filo'),
+      testata: bloccoTestata,
+      cast: bloccoCast,
+      personaggi: bloccoPersonaggi,
+      testo: bloccoTesto,
+      riga: b => el('p', 'riga-nomi', md(b.testo)),
+      regia: bloccoRegia,
+      tecnici: bloccoTecnici,
+      fornitore: bloccoFornitore,
+      prevendita: bloccoPrevendita
+    };
+
+    // ---------------------------------------------------------------- pagina
+    function componi(d) {
+      document.title = (d.titolo.righe || []).join(' ') + ' — Locandine dei teatri di Gravellona';
+
+      foglio.className = 'locandina' + (d.layout === 'fitto' ? ' fitto' : '');
+      foglio.style.setProperty('--inchiostro', d.colori.sfondo);
+      foglio.style.setProperty('--carta', d.colori.testo);
+      if (d.corpoFitto) foglio.style.setProperty('--corpo-fitto', d.corpoFitto);
+      if (d.formato) {
+        foglio.style.setProperty('--foglio-l', d.formato.latoLungo);
+        foglio.style.setProperty('--foglio-c', d.formato.latoCorto);
+      }
+      foglio.setAttribute('aria-label', 'Locandina: ' + (d.titolo.righe || []).join(' '));
+
+      // augurio in testa (manifesti di fine anno)
+      if (d.augurio) foglio.appendChild(bloccoTesto({ ...d.augurio, dati: d }));
+
+      // testata
+      if (d.testata !== false) {
+        foglio.appendChild(bloccoTestata({ dati: d }));
+      }
+
+      // data e ora
+      if (d.data) {
+        foglio.appendChild(el('div', 'filo'));
+        const quando = el('section', 'quando' + (d.anno ? ' con-anno' : ''));
+        if (d.anno) quando.appendChild(el('span', 'anno', esc(d.anno)));
+        const data = el('p', 'data' + (d.data.includes('<br') ? ' multilinea' : ''), md(d.data));
+        quando.appendChild(data);
+        if (d.anno) quando.appendChild(el('span', 'anno', esc(d.anno)));
+        if (d.ora) quando.appendChild(el('p', 'ora', '<span>' + esc(d.ora) + '</span>'));
+        foglio.appendChild(quando);
+      }
+
+      // compagnia (nastro sincrono: il segnaposto viene sostituito dopo)
+      let segnaposto = null;
+      if (d.nastro !== false) {
+        const compagnia = el('section', 'compagnia');
+        compagnia.appendChild(el('p', 'la', 'La'));
+        segnaposto = el('div', 'nastro-segnaposto');
+        compagnia.appendChild(segnaposto);
+        if (d.presenta) compagnia.appendChild(el('p', 'presenta', esc(d.presenta)));
+        foglio.appendChild(compagnia);
+      }
+
+      // titolo
+      const titolo = el('section', 'titolo');
+      const righe = d.titolo.righe || [];
+      const prima = esc(righe[0] || '') + (d.titolo.coda ? ' <span class="cong">' + esc(d.titolo.coda) + '</span>' : '');
+      const resto = righe.slice(1).map(esc).join('<br>');
+      const classiTitolo = 'testo' + (d.titolo.largo ? ' largo' : '') +
+        (d.titolo.stile === 'cond' ? ' cond' : '') + (d.titolo.spaziato ? ' spaziato' : '');
+      titolo.appendChild(el('h1', classiTitolo, prima + (resto ? '<br>' + resto : '')));
+      if (d.autore) titolo.appendChild(el('p', 'autore', esc(d.autore)));
+      if (d.descrizione) titolo.appendChild(el('p', 'genere', esc(d.descrizione)));
+      foglio.appendChild(titolo);
+
+      // blocchi
+      (d.blocchi || []).forEach(b => {
+        const f = tipi[b.tipo];
+        if (f) foglio.appendChild(f({ ...b, dati: d }));
+      });
+
+      foglio.hidden = false;
+
+      // scheda
+      if (d.scheda) {
+        let html = '<h2>Scheda</h2><dl>';
+        const voci = [
+          ['Spettacolo', d.scheda.spettacolo], ['Autore', d.scheda.autore],
+          ['Compagnia', d.scheda.compagnia], ['Regia', d.scheda.regia],
+          ['Date', d.scheda.date + (d.scheda.dubbio ? '<br><span class="dubbio">' + esc(d.scheda.dubbio) + '</span>' : '')],
+          ['Teatro', d.scheda.teatro], ['Locandina', d.scheda.locandina]
+        ];
+        voci.forEach(([k, v]) => { if (v) html += '<dt>' + k + '</dt><dd>' + v + '</dd>'; });
+        html += '</dl>';
+
+        if (!solo) {
+          html += '<div class="azioni"><button type="button" onclick="window.print()">Stampa / salva in PDF</button>' +
+            '<a href="index.html">← Tutte le locandine</a></div>';
+          html += '<div class="temi"><p class="temi-etichetta">Prova i colori</p><div class="azioni">' +
+            [['originale', null], ['blu', ['#1d3e73', '#f1f4ef']], ['nero', ['#171514', '#f2ede2']],
+            ['rosso', ['#c2261c', '#fff7ee']], ['giallo', ['#f2c33c', '#241d12']],
+            ['avorio', ['#f3ead2', '#1f3f7a']], ['verde', ['#79c46f', '#2a1d10']]]
+              .map(([nome, c]) => '<button type="button" data-sfondo="' + (c ? c[0] : d.colori.sfondo) +
+                '" data-testo="' + (c ? c[1] : d.colori.testo) + '">' + nome + '</button>').join('') +
+            '</div></div>';
+        }
+        scheda.innerHTML = html;
+        scheda.hidden = false;
+      }
+
+      return segnaposto;
+    }
+
+    // ---------------------------------------------------------------- avvio
+    (async () => {
+      if (!id) {
+        document.body.innerHTML = '<p class="errore">Manca il parametro <code>?p=</code>: ' +
+          'esempio <code>locandina.html?p=due-dozzine-1995</code>. ' +
+          'L\'elenco è in <a href="index.html">index.html</a>.</p>';
+        return;
+      }
+      try {
+        const d = await (await fetch('../dati/' + id + '.json')).json();
+        const segnaposto = componi(d);
+        if (segnaposto) segnaposto.replaceWith(await nastro(d.compagnia || ['Compagnia', 'Teatrale', 'Gravellonese']));
+
+        if (solo) document.body.classList.add('solo');
+
+        // prova colori
+        document.querySelectorAll('[data-sfondo]').forEach(b => b.addEventListener('click', () => {
+          foglio.style.setProperty('--inchiostro', b.dataset.sfondo);
+          foglio.style.setProperty('--carta', b.dataset.testo);
+          document.querySelectorAll('[data-sfondo]').forEach(x => x.classList.toggle('attivo', x === b));
+        }));
+      } catch (e) {
+        document.body.innerHTML = '<p class="errore">Locandina «' + esc(id) + '» non trovata. ' +
+          'Controlla che esista <code>dati/' + esc(id) + '.json</code>. ' +
+          'Elenco: <a href="index.html">index.html</a>.</p>';
+      }
+    })();
+  </script>
+
+</body>
+
+</html>

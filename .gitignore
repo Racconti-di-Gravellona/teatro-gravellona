@@ -1,4 +1,7 @@
 # foto dei documenti: solo uso di lavoro, non si pubblicano
+documenti/**/*.jpg
+documenti/**/*.jpeg
+documenti/**/*.png
 documenti/*.jpg
 documenti/*.jpeg
 documenti/*.png

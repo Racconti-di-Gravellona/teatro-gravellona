@@ -1,0 +1,121 @@
+{
+  "id": "tredici-a-tavola-1997",
+  "layout": "fitto",
+  "colori": {
+    "sfondo": "#1a2c6e",
+    "testo": "#f1efe6"
+  },
+  "augurio": {
+    "allinea": "destra",
+    "font": "corsivo",
+    "corpo": 1.6,
+    "righe": [
+      "Augurandovi Buon Natale",
+      "ed un Felice Anno Nuovo,",
+      "la Compagnia Teatrale vi dà",
+      "appuntamento al"
+    ]
+  },
+  "teatro": "SAN FAUSTINO",
+  "luogo": "Gravellona Lomellina",
+  "data": "il 17 - 18 - 19 - 25 - 26<br>GENNAIO 1997",
+  "compagnia": [
+    "Compagnia",
+    "Teatrale",
+    "Gravellonese"
+  ],
+  "presenta": "presenta",
+  "titolo": {
+    "righe": [
+      "Tredici",
+      "a tavola"
+    ],
+    "spaziato": true
+  },
+  "autore": "di Marc Gilbert Sauvajon",
+  "descrizione": "Commedia brillante in tre atti",
+  "blocchi": [
+    {
+      "tipo": "personaggi",
+      "etichetta": "Personaggi ed interpreti",
+      "bordo": true,
+      "voci": [
+        {
+          "chi": "Maddalena Villardier",
+          "cosa": "Margherita **Baratti**"
+        },
+        {
+          "chi": "Consuelo Dolores Koukouwsko",
+          "cosa": "Ilaria **Abbradi**"
+        },
+        {
+          "chi": "Veronica Chambon",
+          "cosa": "Simona **Baldo**"
+        },
+        {
+          "chi": "Antonio Villardier",
+          "cosa": "Marco **Slanzi**"
+        },
+        {
+          "chi": "Dottor Peloursat",
+          "cosa": "Dino **Chittoglio**"
+        },
+        {
+          "chi": "Federico",
+          "cosa": "Alessandro **Fasoli**"
+        },
+        {
+          "chi": "Giancarlo Chambon",
+          "cosa": "Emanuele **Moretto**"
+        },
+        {
+          "chi": "Dupaillon",
+          "cosa": "Enzio **Stangalino**"
+        }
+      ]
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "regia",
+      "prima": "Regia di",
+      "nome": "Nando Carnevale"
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "tecnici",
+      "etichetta": "Dietro le quinte:",
+      "colonne": 2,
+      "voci": [
+        {
+          "chi": "Tecnici luci e audio",
+          "cosa": "Costanza **Viti**<br>Gian Luca **Bussola**"
+        },
+        {
+          "chi": "Parrucchiere e trucco",
+          "cosa": "Elisabetta **Bevilacqua**<br>Gianna **Combi**"
+        }
+      ]
+    },
+    {
+      "tipo": "prevendita",
+      "aCapo": true,
+      "sinistra": "Prevendita biglietti presso distributore carburanti **Carnevale**",
+      "prezzo": "Posto unico L. 12.000"
+    }
+  ],
+  "scheda": {
+    "spettacolo": "Tredici a tavola — commedia brillante in tre atti",
+    "autore": "Marc Gilbert Sauvajon",
+    "compagnia": "Compagnia Teatrale Gravellonese",
+    "regia": "Nando Carnevale",
+    "date": "17 – 18 – 19 – 25 – 26 gennaio 1997",
+    "dubbio": "Il riepilogo dattiloscritto 1994–1997 riporta 17-18-19-25 gennaio, senza il 26",
+    "teatro": "Teatro San Faustino, Gravellona Lomellina — posto unico L. 12.000",
+    "locandina": "Foto di bacheca <code>IMG_20230320_171158969.jpg</code>"
+  },
+  "corpoFitto": 3.9
+}

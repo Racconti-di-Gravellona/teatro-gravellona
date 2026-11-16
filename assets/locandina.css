@@ -1,0 +1,1031 @@
+/* ==========================================================================
+   Locandine dei teatri di Gravellona Lomellina — stile "manifesto"
+   Ricostruzione tipografica delle locandine della Compagnia Teatrale
+   Gravellonese (modello: «Due dozzine di rose scarlatte», ottobre 1995).
+
+   Uso: una pagina = un <article class="locandina">, formato A4 verticale.
+   I colori si cambiano con due variabili su .locandina:
+       --inchiostro      fondo del manifesto (nel 1995: bordeaux)
+       --carta           colore del testo (crema)
+   Esempio blu (marzo 1995, «Quel simpatico commendatore»):
+       style="--inchiostro:#1d3e73;--carta:#f2f4f0"
+   ========================================================================== */
+
+/* --- caratteri (self-hosted, licenza OFL: vedi fonts/LICENZE.md) ----------
+   Sostituti liberi dei caratteri con cui sono state fatte le locandine
+   originali (suite Microsoft, caratteri non redistribuibili):
+     Times New Roman  -> Tinos          (stesse misure, disegno quasi uguale)
+     Impact           -> Anton          (condensato nerissimo, stesso ruolo)
+     Arial / Trebuchet-> Istok Web      (sans larga e aperta, «a» a due occhielli) */
+@font-face {
+  font-family: "Tinos";
+  src: url("fonts/tinos-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tinos";
+  src: url("fonts/tinos-700i.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tinos";
+  src: url("fonts/tinos-400i.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Anton";
+  src: url("fonts/anton-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Istok Web";
+  src: url("fonts/istok-web-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Istok Web";
+  src: url("fonts/istok-web-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- tavolozza e famiglie ------------------------------------------------ */
+:root {
+  --carta: #f6efe1;
+  --inchiostro: #8c2b23;
+  --filo: rgba(246, 239, 225, .55);
+  --filo: color-mix(in srgb, var(--carta) 55%, transparent);
+  --filo-tenue: rgba(246, 239, 225, .3);
+  --filo-tenue: color-mix(in srgb, var(--carta) 30%, transparent);
+  --sans: "Istok Web", "Trebuchet MS", "Helvetica Neue", Arial, sans-serif;
+  --cond: "Anton", "Haettenschweiler", "Arial Narrow", sans-serif;
+  --serif: "Tinos", "Times New Roman", Times, serif;
+  --corsivo: "Tinos", "Times New Roman", Times, serif;
+}
+
+/* --- temi (colore del fondo e del testo) --------------------------------
+   Si applicano al manifesto: <article class="locandina tema-giallo">
+   --inchiostro : colore del fondo
+   --carta      : colore di testo, filetti e disegni
+   --fondo      : immagine di fondo (facoltativa, sostituisce le ombre)      */
+.tema-bordeaux {
+  --inchiostro: #8c2b23;
+  --carta: #f6efe1
+}
+
+.tema-blu {
+  --inchiostro: #1d3e73;
+  --carta: #f1f4ef
+}
+
+.tema-nero {
+  --inchiostro: #171514;
+  --carta: #f2ede2;
+  --fondo: radial-gradient(120% 80% at 50% 0%, rgba(255, 255, 255, .08), rgba(255, 255, 255, 0) 62%),
+    radial-gradient(120% 70% at 50% 100%, rgba(255, 255, 255, .05), rgba(255, 255, 255, 0) 58%)
+}
+
+.tema-rosso {
+  --inchiostro: #c2261c;
+  --carta: #fff7ee;
+  --fondo: radial-gradient(115% 70% at 50% 0%, rgba(0, 0, 0, .18), rgba(0, 0, 0, 0) 62%),
+    radial-gradient(120% 75% at 50% 100%, rgba(90, 0, 0, .22), rgba(0, 0, 0, 0) 58%)
+}
+
+.tema-giallo {
+  --inchiostro: #f2c33c;
+  --carta: #241d12;
+  --fondo: radial-gradient(110% 70% at 50% 0%, rgba(255, 255, 255, .4), rgba(255, 255, 255, 0) 62%),
+    radial-gradient(120% 80% at 50% 100%, rgba(120, 78, 0, .2), rgba(120, 78, 0, 0) 58%)
+}
+
+.tema-cielo {
+  --inchiostro: #eaf3fb;
+  --carta: #12395f;
+  --fondo: linear-gradient(172deg, #ffffff 0%, #f0f7fd 38%, #dbeaf7 68%, #bcd8ee 100%)
+}
+
+/* carta avorio e inchiostro blu: manifesti 1997 (Al Paradis) e 2005 (Magnacan) */
+.tema-avorio {
+  --inchiostro: #f3ead2;
+  --carta: #1f3f7a;
+  --fondo: radial-gradient(120% 80% at 50% 0%, rgba(120, 100, 60, .12), rgba(120, 100, 60, 0) 60%),
+    radial-gradient(120% 80% at 50% 100%, rgba(120, 100, 60, .1), rgba(120, 100, 60, 0) 58%)
+}
+
+/* carta verde e inchiostro bruno: manifesto 1984 (Inferno 2000), stampato
+   in bicromia su foglio verde */
+.tema-verde {
+  --inchiostro: #79c46f;
+  --carta: #2a1d10;
+  --fondo: radial-gradient(120% 80% at 50% 0%, rgba(255, 255, 255, .22), rgba(255, 255, 255, 0) 62%),
+    radial-gradient(120% 80% at 50% 100%, rgba(60, 90, 30, .18), rgba(60, 90, 30, 0) 58%)
+}
+
+/* --- pagina (schermo) ---------------------------------------------------- */
+* {
+  box-sizing: border-box
+}
+
+html {
+  background: #24211f
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px 56px;
+  font-family: var(--sans);
+  color: #e8e2d6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px
+}
+
+/* --- il manifesto -------------------------------------------------------- */
+.locandina {
+  /* formato del foglio in millimetri: il lato lungo è quello di un A4, il
+     lato corto quello misurato sul manifesto originale */
+  --foglio-l: 297;
+  --foglio-c: 232;
+  --larghezza: min(calc(var(--foglio-c) * 1mm), calc(100vw - 2rem));
+  --unita: calc(var(--larghezza) / var(--foglio-c));
+  width: var(--larghezza);
+  aspect-ratio: var(--foglio-c) / var(--foglio-l);
+  --margine-lato: 23;
+  /* margine destro e sinistro in millimetri proporzionali: si alza per i
+     manifesti originali più stretti dell'A4 */
+  padding: calc(var(--unita) * 12) calc(var(--unita) * var(--margine-lato)) calc(var(--unita) * 10);
+  font-size: calc(var(--unita) * 4.35);
+  /* unità di scala: tutto il manifesto è in em */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: var(--carta);
+  background-color: var(--inchiostro);
+  background-image: var(--fondo,
+    radial-gradient(115% 70% at 50% 0%, rgba(0, 0, 0, .20), rgba(0, 0, 0, 0) 62%),
+    radial-gradient(120% 75% at 50% 100%, rgba(0, 0, 0, .26), rgba(0, 0, 0, 0) 58%));
+  text-align: center;
+  font-kerning: normal;
+  font-variant-ligatures: common-ligatures;
+  -webkit-font-smoothing: antialiased;
+}
+
+.locandina p,
+.locandina h1,
+.locandina ul {
+  margin: 0;
+  padding: 0
+}
+
+.locandina ul {
+  list-style: none
+}
+
+/* filo orizzontale */
+.filo {
+  height: 1px;
+  background: var(--filo);
+  flex: none
+}
+
+/* --- testata ------------------------------------------------------------- */
+.testata .teatro {
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: 2.9em;
+  line-height: 1.05;
+  letter-spacing: .004em
+}
+
+.testata .teatro .nome {
+  font-weight: 400
+}
+
+.testata .luogo {
+  margin-top: .35em;
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: .78em;
+  letter-spacing: .2em;
+  text-transform: uppercase
+}
+
+/* --- data ---------------------------------------------------------------- */
+.quando {
+  margin-top: 1.9em
+}
+
+.quando .data {
+  font-family: var(--cond);
+  font-weight: 400;
+  font-size: 4.7em;
+  line-height: .94;
+  letter-spacing: -.004em;
+  text-transform: uppercase;
+  white-space: nowrap
+}
+
+.quando .ora {
+  display: flex;
+  align-items: center;
+  gap: .95em;
+  margin-top: .18em;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-style: normal;
+  font-size: 1.45em;
+  line-height: 1
+}
+
+.quando .ora::before,
+.quando .ora::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--filo-tenue)
+}
+
+/* --- compagnia (nastro + presenta) -------------------------------------- */
+.compagnia {
+  margin-top: 1.7em
+}
+
+.compagnia .la {
+  font-family: var(--corsivo);
+  font-style: italic;
+  font-size: 1.55em;
+  line-height: 1
+}
+
+.nastro {
+  position: relative;
+  width: 20em;
+  margin: .1em auto 0
+}
+
+/* il nastro è il logo vettoriale della compagnia, in linea nella pagina:
+   il tratto prende currentColor e quindi il colore del tema */
+.nastro .disegno {
+  display: block;
+  width: 100%;
+  height: auto
+}
+
+.nastro .titolare {
+  position: absolute;
+  top: 6%;
+  height: 48%;
+  left: 25%;
+  right: 25%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: .82em;
+  line-height: 1.32;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  text-indent: .12em
+}
+
+.compagnia .presenta {
+  font-family: var(--corsivo);
+  font-style: italic;
+  font-size: 1.55em;
+  line-height: 1;
+  margin-top: -.1em
+}
+
+/* --- titolo -------------------------------------------------------------- */
+.titolo {
+  margin-top: 1.35em !important
+}
+
+.titolo .testo {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 4.0em;
+  line-height: .94;
+  letter-spacing: .002em;
+  text-transform: uppercase
+}
+
+.titolo .cong {
+  font-family: var(--corsivo);
+  font-style: italic;
+  font-weight: 400;
+  font-size: .56em;
+  letter-spacing: 0;
+  text-transform: none;
+  padding-left: .1em;
+  vertical-align: .06em
+}
+
+.titolo .autore {
+  margin-top: .55em;
+  font-family: var(--corsivo);
+  font-weight: 700;
+  font-style: italic;
+  font-size: 1.5em;
+  line-height: 1.1
+}
+
+.titolo .genere {
+  margin-top: .3em;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: .92em;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  text-indent: .2em
+}
+
+/* --- cast ---------------------------------------------------------------- */
+.ruolo {
+  margin-top: 1.5em !important
+}
+
+.etichetta.bloccata {
+  display: block;
+  padding: .45em 0;
+  border-top: 1px solid var(--filo-tenue);
+  border-bottom: 1px solid var(--filo-tenue)
+}
+
+.etichetta {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: .86em;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  text-indent: .24em
+}
+
+.ruolo .nomi.diagonali {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .12em 0;
+  margin: .95em auto 0;
+  max-width: 24em;
+  justify-items: center
+}
+
+.ruolo .nomi.diagonali li:nth-child(1) {
+  grid-area: 1 / 1
+}
+
+.ruolo .nomi.diagonali li:nth-child(2) {
+  grid-area: 2 / 2
+}
+
+.ruolo .nomi.diagonali li:nth-child(3) {
+  grid-area: 3 / 3
+}
+
+.ruolo .nomi.diagonali li:nth-child(4) {
+  grid-area: 4 / 4
+}
+
+.ruolo .nomi.diagonali li:nth-child(5) {
+  grid-area: 5 / 1
+}
+
+.ruolo .nomi.diagonali li:nth-child(6) {
+  grid-area: 6 / 2
+}
+
+.ruolo .nomi {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .3em 1.35em;
+  margin-top: .55em
+}
+
+.ruolo .nomi li {
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 1em;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  white-space: nowrap
+}
+
+.ruolo .nomi li b {
+  font-weight: 600;
+  letter-spacing: .045em
+}
+
+/* --- regia --------------------------------------------------------------- */
+.regia.attaccata {
+  margin-top: 0 !important
+}
+
+.regia {
+  margin-top: 1.3em !important;
+  margin-bottom: .45em;
+  font-family: var(--corsivo);
+  font-style: italic;
+  font-size: 1.75em;
+  line-height: 1.1
+}
+
+.regia b {
+  font-family: var(--sans);
+  font-style: normal;
+  font-weight: 600;
+  font-size: .82em;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  vertical-align: .06em;
+  white-space: nowrap
+}
+
+/* --- tecnici ------------------------------------------------------------- */
+.tecnici {
+  margin-top: 1.3em !important
+}
+
+.tecnici .nomi {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .3em .6em;
+  margin-top: .55em;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: .98em;
+  letter-spacing: .05em;
+  text-transform: uppercase
+}
+
+.tecnici .nomi li {
+  display: flex;
+  justify-content: flex-end;
+  gap: .45em
+}
+
+.tecnici .nomi li:nth-child(even) {
+  justify-content: flex-start
+}
+
+.tecnici .nomi b {
+  font-weight: 600
+}
+
+/* --- chiusura: respiro + riga di servizio ------------------------------- */
+.chiusa {
+  margin-top: auto;
+  padding-top: 1.2em
+}
+
+.chiusa .ingresso {
+  font-family: var(--corsivo);
+  font-style: italic;
+  font-size: 1.25em;
+  line-height: 1
+}
+
+/* --- scheda fuori manifesto (schermo) ---------------------------------- */
+.scheda {
+  width: min(calc(var(--foglio-c, 210) * 1mm), 100%);
+  font-size: 15px;
+  line-height: 1.55;
+  color: #d9d2c4
+}
+
+.scheda h2 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.35em;
+  margin: 0 0 .5em;
+  color: #f2ead9;
+  border-bottom: 1px solid #4a443e;
+  padding-bottom: .35em
+}
+
+.scheda dl {
+  display: grid;
+  grid-template-columns: 8.5em 1fr;
+  gap: .3em 1em;
+  margin: 0
+}
+
+.scheda dt {
+  color: #9d958a;
+  font-size: .9em;
+  letter-spacing: .04em;
+  text-transform: uppercase
+}
+
+.scheda dd {
+  margin: 0
+}
+
+.scheda a {
+  color: #e5b98a
+}
+
+.scheda .nota {
+  margin: .9em 0 0;
+  font-size: .88em;
+  color: #9d958a
+}
+
+.scheda .nota a {
+  color: #e5b98a
+}
+
+.scheda .dubbio {
+  font-size: .88em;
+  color: #9d958a
+}
+
+.azioni {
+  display: flex;
+  gap: .6em;
+  flex-wrap: wrap;
+  margin-top: 1.1em
+}
+
+.azioni button,
+.azioni a {
+  font: inherit;
+  font-size: .9em;
+  padding: .5em 1em;
+  border: 1px solid #5b544c;
+  border-radius: 2px;
+  background: #302c29;
+  color: #e8e2d6;
+  text-decoration: none;
+  cursor: pointer
+}
+
+.azioni button:hover,
+.azioni a:hover {
+  background: #3b3631;
+  border-color: #74695c
+}
+
+.temi {
+  margin-top: 1.4em;
+  padding-top: 1.1em;
+  border-top: 1px solid #3d3833;
+}
+
+.temi-etichetta {
+  margin: 0 0 .55em;
+  font-size: .8em;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: #9d958a
+}
+
+.temi .azioni {
+  margin-top: 0
+}
+
+.temi button.attivo {
+  background: #e8e2d6;
+  border-color: #e8e2d6;
+  color: #24211f
+}
+
+/* --- stampa -------------------------------------------------------------- */
+@page {
+  size: A4 portrait;
+  margin: 0
+}
+
+/* --- modo «solo manifesto» ----------------------------------------------
+   Aggiungendo ?solo all'indirizzo la pagina mostra soltanto il foglio A4:
+   serve per gli iframe della pagina «prove-colori» e per incorporare la
+   locandina altrove.                                                       */
+body.solo {
+  padding: 0;
+  gap: 0;
+  background: #000
+}
+
+body.solo .locandina {
+  --larghezza: 100vw
+}
+
+body.solo .scheda,
+body.solo .azioni,
+body.solo .temi {
+  display: none !important
+}
+
+@media print {
+  html,
+  body {
+    background: #fff;
+    padding: 0;
+    display: block
+  }
+
+  .scheda,
+  .azioni,
+  .avviso {
+    display: none !important
+  }
+
+  .locandina {
+    --larghezza: calc(var(--foglio-c) * 1mm);
+    aspect-ratio: auto;
+    height: calc(var(--foglio-l) * 1mm);
+    margin: 0;
+    page-break-after: avoid;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact
+  }
+}
+
+/* ==========================================================================
+   Varianti per le locandine «fitte» (1996-1997): più blocchi di testo, corpo
+   più piccolo. Si attivano aggiungendo la classe .fitto al manifesto.
+   ========================================================================== */
+.fitto {
+  font-size: calc(var(--unita) * var(--corpo-fitto, 4.1))
+}
+
+.fitto .quando {
+  margin-top: 1.15em
+}
+
+.fitto .quando .data {
+  font-size: 4.1em
+}
+
+/* nelle locandine 1996-1997 l'orario è in sans tondo, non in corsivo */
+.fitto .quando .ora {
+  margin-top: .3em;
+  font-family: var(--sans);
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1.2em;
+  letter-spacing: .03em
+}
+
+.fitto .compagnia {
+  margin-top: 1em
+}
+
+.fitto .nastro {
+  width: 16em
+}
+
+.fitto .titolo {
+  margin-top: 1em !important
+}
+
+.fitto .titolo .testo {
+  font-size: 2.85em;
+  letter-spacing: .004em;
+  white-space: nowrap
+}
+
+.fitto .titolo .testo.largo {
+  font-weight: 400;
+  letter-spacing: .045em
+}
+
+.fitto .titolo .genere {
+  margin-top: .45em;
+  font-size: .78em;
+  letter-spacing: .2em
+}
+
+/* cast su tre colonne, in ordine di lettura per colonna */
+.colonne {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 .7em;
+  margin-top: .55em;
+  font-family: var(--sans);
+  font-size: .79em;
+  line-height: 1.34;
+  letter-spacing: .05em;
+  text-transform: uppercase
+}
+
+.colonne ul {
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+.colonne b {
+  font-weight: 600
+}
+
+/* la colonna di mezzo parte più in alto, come nel manifesto */
+.colonne.sfalsate {
+  margin-top: 1.95em
+}
+
+.colonne.sfalsate ul:nth-child(2) {
+  margin-top: -1.2em
+}
+
+/* elenco in linea, separato da punti mediani */
+.riga-nomi {
+  margin-top: .3em;
+  font-family: var(--sans);
+  font-size: .79em;
+  line-height: 1.4;
+  letter-spacing: .05em;
+  text-transform: uppercase
+}
+
+.riga-nomi b {
+  font-weight: 600
+}
+
+.riga-nomi .sep {
+  opacity: .45;
+  padding: 0 .5em
+}
+
+/* coppie etichetta / nome, per i tecnici */
+.coppie {
+  display: grid;
+  gap: .55em .9em;
+  margin-top: .55em;
+  font-family: var(--sans);
+  font-size: .75em;
+  line-height: 1.3;
+  letter-spacing: .05em;
+  text-transform: uppercase
+}
+
+.coppie.due {
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.coppie.tre {
+  grid-template-columns: repeat(3, minmax(0, 1fr))
+}
+
+.coppie.uno {
+  grid-template-columns: 1fr
+}
+
+.coppie > div {
+  display: flex;
+  flex-direction: column
+}
+
+.coppie .chi {
+  font-weight: 600
+}
+
+/* righe di servizio in coda al manifesto */
+.fornitore {
+  margin-top: .85em;
+  font-family: var(--sans);
+  font-size: .73em;
+  line-height: 1.45;
+  letter-spacing: .05em;
+  text-transform: uppercase
+}
+
+.fornitore p + p {
+  margin-top: .35em !important
+}
+
+.fornitore .ditta {
+  display: block;
+  margin: .15em 0 .1em;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.55em;
+  line-height: 1.1;
+  letter-spacing: 0;
+  text-transform: none
+}
+
+.prevendita {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 1.4em;
+  flex-wrap: wrap;
+  margin-top: 1.1em;
+  font-family: var(--sans);
+  font-size: .8em;
+  line-height: 1.3;
+  letter-spacing: .05em;
+  text-transform: uppercase
+}
+
+.prevendita .prezzo {
+  font-family: var(--cond);
+  font-weight: 600;
+  font-size: 1.45em;
+  letter-spacing: .01em
+}
+
+/* ==========================================================================
+   Varianti per manifesti di composizione diversa (1984, 1997): righe di
+   testo libere, anni a lato della data, personaggi in coppia, titolo
+   condensato. Si attivano dai campi del JSON.
+   ========================================================================== */
+
+/* riga di testo libera: allineamento, famiglia, corpo e peso si decidono
+   nel JSON (blocco di tipo «testo») */
+.testo-libero {
+  margin-top: .45em !important;
+  line-height: 1.24
+}
+
+.testo-libero:first-child {
+  margin-top: 0 !important
+}
+
+.testo-libero.centro {
+  text-align: center
+}
+
+.testo-libero.destra {
+  text-align: right
+}
+
+.testo-libero.sans {
+  font-family: var(--sans)
+}
+
+.testo-libero.serif {
+  font-family: var(--serif)
+}
+
+.testo-libero.corsivo {
+  font-family: var(--corsivo);
+  font-style: italic
+}
+
+.testo-libero.cond {
+  font-family: var(--cond)
+}
+
+.testo-libero.forte {
+  font-weight: 700
+}
+
+.testo-libero.maiuscolo {
+  text-transform: uppercase
+}
+
+.testo-libero.spaziato {
+  letter-spacing: .12em
+}
+
+/* quando la testata segue un augurio, staccarla */
+.testo-libero + .testata {
+  margin-top: 1.15em
+}
+
+/* seconda riga della testata (per esempio «Polisportiva Gravellonese») */
+.testata .sottotitolo {
+  margin-top: .3em;
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: .84em;
+  letter-spacing: .14em;
+  text-transform: uppercase
+}
+
+/* data su più righe */
+.quando .data.multilinea {
+  white-space: normal;
+  font-size: 3.5em;
+  line-height: 1.02
+}
+
+/* anno ripetuto ai due lati della data: «1984   sabato 28 aprile …   1984» */
+.quando.con-anno {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0 .7em
+}
+
+.quando.con-anno .data {
+  white-space: normal;
+  font-size: 3.2em;
+  line-height: 1.08
+}
+
+.quando.con-anno .anno {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 1em;
+  letter-spacing: .06em;
+  color: inherit;
+  opacity: .85
+}
+
+/* titolo in neretto condensato (Impact nell'originale) */
+.titolo .testo.cond,
+.fitto .titolo .testo.cond {
+  font-family: var(--cond);
+  font-weight: 400;
+  font-size: 5.6em;
+  line-height: .9;
+  letter-spacing: .006em
+}
+
+/* titolo serif molto spaziato (Tredici a tavola) */
+.titolo .testo.spaziato,
+.fitto .titolo .testo.spaziato {
+  letter-spacing: .055em;
+  text-indent: .055em
+}
+
+/* personaggi ed interpreti: a sinistra il personaggio in corsivo, a destra
+   l'interprete in neretto, incolonnati */
+.personaggi {
+  margin-top: .55em;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .12em 1.3em;
+  font-size: .8em;
+  line-height: 1.36
+}
+
+.personaggi > div {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0 .7em
+}
+
+.personaggi .chi {
+  font-family: var(--corsivo);
+  font-style: italic;
+  text-align: right;
+  text-transform: uppercase;
+  letter-spacing: .03em
+}
+
+.personaggi .cosa {
+  font-family: var(--sans);
+  font-weight: 700;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: .03em
+}
+
+/* personaggi su una colonna sola: nomi incolonnati a metà foglio */
+.personaggi.uno {
+  grid-template-columns: 1fr;
+  font-size: .86em
+}
+
+.personaggi.uno > div {
+  grid-template-columns: minmax(0, 44%) 1fr
+}
+
+/* tecnici in tabella: etichetta a sinistra, nomi a destra, sulla stessa riga */
+.coppie.tabella > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 .9em;
+  align-items: baseline
+}
+
+.coppie.tabella .chi {
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: .02em
+}
+
+.coppie.tabella .cosa {
+  font-weight: 700;
+  text-align: left
+}
+
+/* righe di servizio impilate invece che affiancate */
+.prevendita.a-capo {
+  flex-direction: column;
+  align-items: center;
+  gap: .3em
+}
