@@ -7,6 +7,16 @@ body {
     color: #222
 }
 
+.costruzione {
+    margin: 0 0 1.2em;
+    padding: .6em .8em;
+    border: 1px solid #b8842a;
+    background: #fff3d6;
+    color: #6b4a00;
+    font-weight: bold;
+    text-align: center
+}
+
 h1 {
     font-size: 1.6em
 }
