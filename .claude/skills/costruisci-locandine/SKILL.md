@@ -84,7 +84,7 @@ comune, ricontrollare tutte le locandine.
 ## 6. Home e consegna
 
 - Aggiungere la `figure` in `index.html`, in ordine di data, con «apri»,
-  «foto originale» e «video» (canale
+  «foto originale» e `<a class="video">Guarda su YouTube</a>` (canale
   `youtube.com/@compagniateatralegravellon7214`).
 - Spettacolo senza manifesto: scheda `.vuoto` «Locandina non ritrovata».
 - Mostrare il risultato. Commit e pubblicazione solo se richiesti.
