@@ -1029,3 +1029,8 @@ body.solo .temi {
   align-items: center;
   gap: .3em
 }
+
+/* dedica al posto di «presenta»: è più larga del nastro, va sotto le code */
+.presenta.dedica {
+  margin-top: .9em
+}
