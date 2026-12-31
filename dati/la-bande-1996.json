@@ -1,6 +1,7 @@
 {
   "id": "la-bande-1996",
   "layout": "fitto",
+  "corpoFitto": 3.88,
   "colori": { "sfondo": "#f2c33c", "testo": "#241d12" },
   "teatro": "SAN FAUSTINO",
   "luogo": "Gravellona Lomellina",

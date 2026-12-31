@@ -1,6 +1,7 @@
 {
   "id": "inferno-2000-1984",
   "layout": "fitto",
+  "corpoFitto": 3.8,
   "colori": {
     "sfondo": "#79c46f",
     "testo": "#2a1d10"

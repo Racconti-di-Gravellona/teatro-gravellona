@@ -172,7 +172,7 @@ body {
   /* margine destro e sinistro in millimetri proporzionali: si alza per i
      manifesti originali più stretti dell'A4 */
   padding: calc(var(--unita) * 12) calc(var(--unita) * var(--margine-lato)) calc(var(--unita) * 10);
-  font-size: calc(var(--unita) * 4.35);
+  font-size: calc(var(--unita) * 4.15);
   /* unità di scala: tutto il manifesto è in em */
   display: flex;
   flex-direction: column;
@@ -202,6 +202,7 @@ body {
 /* filo orizzontale */
 .filo {
   height: 1px;
+  margin: .6em 0;
   background: var(--filo);
   flex: none
 }
@@ -1033,4 +1034,13 @@ body.solo .temi {
 /* dedica al posto di «presenta»: è più larga del nastro, va sotto le code */
 .presenta.dedica {
   margin-top: .9em
+}
+
+/* aria intorno alle righe: il testo non deve toccarle */
+.locandina .quando .ora {
+  margin-top: .55em
+}
+
+.locandina .etichetta.bloccata {
+  margin-bottom: .8em
 }
