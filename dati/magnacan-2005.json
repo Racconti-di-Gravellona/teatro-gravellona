@@ -1,0 +1,68 @@
+{
+  "id": "magnacan-2005",
+  "layout": "fitto",
+  "corpoFitto": 3.5,
+  "colori": { "sfondo": "#f2c33c", "testo": "#1d3e73" },
+  "teatro": "SAN FAUSTINO",
+  "luogo": "Gravellona Lomellina",
+  "data": "16-23-24 aprile 2005",
+  "ora": "ore 21,15",
+  "compagnia": ["Compagnia", "Teatrale", "Gravellonese"],
+  "presenta": "In ricordo di Giuseppe Barbavara",
+  "titolo": { "righe": ["Le disavventure della famiglia", "Magnacan"] },
+  "autore": "di Giuseppe Barbavara",
+  "descrizione": "Commedia dialettale in 3 atti",
+  "blocchi": [
+    { "tipo": "filo" },
+    {
+      "tipo": "cast",
+      "etichetta": "Sul palcoscenico:<br>in ordine di apparizione · orchestra",
+      "stile": "colonne",
+      "gruppi": [
+        ["Annalisa **Varallo**", "Angelo **Barbé**", "Gianni **Mainino**", "Elena **Mainino**", "Valentina **Moretto**", "Il piccolo **Ale**", "Angelo **Veronesi**", "Sergio **Travaglino**", "Ornella **Rigon**", "Matteo **Garza**"],
+        ["Enrico **Palermo**", "Alessandra **Borchio**", "Angelo **Apostolo**", "Cesare **Sartore**", "Federico **Piana**", "Fabio **Vescovo**", "Fabrizio **Cedrino**", "Antonella **Cedrino**"],
+        ["Carlo Alberto **Travaglino**", "Francesco **Airoldi**", "Nicola **Bio**", "Stefano **Garza**", "Paolo **Salmoiraghi**", "Roberto **De Monte**", "Annalisa **Biscaldi**", "Sergio **Belotti**"]
+      ]
+    },
+    { "tipo": "regia", "prima": "Regia", "nome": "Daniele Polato" },
+    {
+      "tipo": "tecnici",
+      "colonne": 3,
+      "voci": [
+        { "chi": "Scenografie", "cosa": "Franco **Biandrate**<br>Bruno **Fiore**" },
+        { "chi": "Musica", "cosa": "**Travaglino** - **Airoldi**" },
+        { "chi": "Audio - Luci", "cosa": "Gianluca **Bussola**<br>Faustino **Travaglino**" },
+        { "chi": "Parrucchiere e trucco", "cosa": "Elisabetta **Bevilacqua**<br>Stefania **Bevilaqua**" },
+        { "chi": "Costumista", "cosa": "Anna **Ferri**" },
+        { "chi": "Aiuto regista", "cosa": "Carlo Alberto **Travaglino**" }
+      ]
+    },
+    { "tipo": "filo" },
+    {
+      "tipo": "prevendita",
+      "aCapo": true,
+      "sinistra": "Prevendita biglietti dal giorno 1 aprile presso Paolo - Rivendita Giornali<br>nelle ore 8-12 / 16-18",
+      "prezzo": "Posto unico € 6"
+    },
+    { "tipo": "filo" },
+    {
+      "tipo": "fornitore",
+      "righe": [
+        "**Colorificio Zanellati Aida** — Corso Torino 64, Vigevano",
+        "**Salumeria Cedrino** — Via Insurrezione 30, Gravellona Lom.",
+        "**CARP s.n.c.** carpenteria metallica — Via Turbigo 109, Pernate (NO)",
+        "**Vasori s.n.c.** tinteggiature e rivestimenti",
+        "**Carnevale Gian Piero** officina carrozzeria — Via Robecchi 8"
+      ]
+    }
+  ],
+  "scheda": {
+    "spettacolo": "Le disavventure della famiglia Magnacan — commedia dialettale in tre atti",
+    "autore": "Giuseppe Barbavara",
+    "compagnia": "Compagnia Teatrale Gravellonese",
+    "regia": "Daniele Polato",
+    "date": "16 – 23 – 24 aprile 2005, ore 21,15",
+    "teatro": "Teatro San Faustino, Gravellona Lomellina — posto unico € 6",
+    "locandina": "Foto di bacheca <code>IMG_20230320_171237995.jpg</code>. L'originale è sbiadito: in origine carta ambra e testo blu. Inserzionisti riportati in forma ridotta."
+  }
+}

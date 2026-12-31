@@ -239,7 +239,7 @@
         compagnia.appendChild(el('p', 'la', 'La'));
         segnaposto = el('div', 'nastro-segnaposto');
         compagnia.appendChild(segnaposto);
-        if (d.presenta) compagnia.appendChild(el('p', 'presenta', esc(d.presenta)));
+        if (d.presenta) compagnia.appendChild(el('p', 'presenta' + (d.presenta.length > 12 ? ' dedica' : ''), esc(d.presenta)));
         foglio.appendChild(compagnia);
       }
 

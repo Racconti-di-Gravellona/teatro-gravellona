@@ -7,6 +7,7 @@ giornale, due locandine in alta risoluzione e due copertine di cassette VHS.
 - Gallery: `index.html`
 - Indice ragionato degli spettacoli: `INDICE.md`
 - Originali: `locandine/` (foto del 2023 + `2006-01_topi-dalbergo_*.jpg`)
+- Anteprime: `miniature/`, generate con `./miniature.sh` (da rilanciare dopo aver aggiunto foto)
 - Ricostruzioni tipografiche in HTML: `locandine-html/` (pagina unica +
   dati JSON in `dati/`), vedi `locandine-html/LEGGIMI.md`
 - Pagina HTML salvata: `2017-02-12_miti-damore-e-di-note_pagina.html`
