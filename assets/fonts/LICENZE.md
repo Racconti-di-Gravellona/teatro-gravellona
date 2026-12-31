@@ -39,3 +39,20 @@ Se i font non si caricano (per esempio aprendo il file con `file://` in Chrome,
 che blocca i font locali per policy CORS), il manifesto resta leggibile con i
 ripieghi dichiarati nelle pile `--sans`, `--cond`, `--serif`, `--corsivo`.
 Per vederlo come deve apparire serve servirlo via HTTP: vedi `LEGGIMI.md`.
+
+## Aggiunti il 31/12/2026, dopo il confronto con le foto
+
+| file | famiglia | licenza | sta per |
+|---|---|---|---|
+| `texgyreheros-*.otf` | TeX Gyre Heros (GUST e-foundry), da CTAN | GUST Font License | Helvetica |
+| `caprasimo-400.woff2` | Caprasimo | OFL 1.1 | Cooper Black (2005) |
+| `opensans-*.woff2` | Open Sans | OFL 1.1 | Tahoma (2005) |
+
+Heros sostituisce Anton e Istok Web nei manifesti: la data era in Helvetica
+neretto, non in Impact.
+
+| file | famiglia | licenza | sta per |
+|---|---|---|---|
+| `limelight.woff2` | Limelight | OFL 1.1 | testata déco, 1998 |
+| `overlock.woff2` | Overlock 900 | OFL 1.1 | titolo tipo Hobo, 1998 |
+| `texgyrebonum-bold.otf` | TeX Gyre Bonum, da CTAN | GUST Font License | Bookman, 1998 |

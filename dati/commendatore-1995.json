@@ -1,0 +1,129 @@
+{
+  "id": "commendatore-1995",
+  "teatro": "SAN FAUSTINO",
+  "luogo": "Gravellona Lomellina",
+  "compagnia": [
+    "Compagnia",
+    "Teatrale",
+    "Gravellonese"
+  ],
+  "presenta": "presenta",
+  "layout": "fitto",
+  "corpoFitto": 3.79,
+  "colori": {
+    "sfondo": "#1762ad",
+    "testo": "#f4ecd8"
+  },
+  "data": "24 - 25 - 26  febbraio 1995<br>3 - 4 - 5  marzo 1995",
+  "ora": "ore 21",
+  "titolo": {
+    "righe": [
+      "Quel simpatico",
+      "commendatore"
+    ]
+  },
+  "autore": "di Giuseppe Barbavara",
+  "descrizione": "Commedia brillante in tre atti",
+  "blocchi": [
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "testo",
+      "testo": "Sul palcoscenico",
+      "maiuscolo": true,
+      "classe": "occhiello"
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "cast",
+      "etichetta": null,
+      "gruppi": [
+        [
+          "Enzio **STANGALINO**",
+          "Annalisa **VARALLO**",
+          "Stefania **MAININO**",
+          "Gianni **MAININO**",
+          "Angelo **BARBÈ**",
+          "Laura **GUIDA**",
+          "Giandomenico **DESANTIS**",
+          "Cinzia **CAPUTO**"
+        ],
+        [
+          "Fabrizio **CEDRINO**",
+          "Emanuele **MORETTO**",
+          "Ilaria **CARPINELLA**",
+          "Simone **PICCOLO**",
+          "Paolo **FERRO**",
+          "Francesco **MAININO**",
+          "Alessandro **ORLANDO**"
+        ],
+        [
+          "Pia **DELFINI**",
+          "Dino **CHITTOGLIO**",
+          "Annalisa **BISCALDI**",
+          "Achille **PALLADINI**",
+          "Sara **ANTONINI**",
+          "Elena **MAININO**",
+          "Marco **SLANZI**",
+          "Rosanna **FASSINA**"
+        ]
+      ]
+    },
+    {
+      "tipo": "testo",
+      "testo": "Arrangiamento musicale ed esecuzione di<br>Emanuele Barbè",
+      "corsivo": true,
+      "maiuscolo": true,
+      "classe": "occhiello"
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "testo",
+      "testo": "Regia di DANIELE POLATO",
+      "corpo": 1.3
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "testo",
+      "testo": "Dietro le quinte",
+      "maiuscolo": true,
+      "classe": "occhiello"
+    },
+    {
+      "tipo": "cast",
+      "etichetta": null,
+      "gruppi": [
+        [
+          "Nando **CARNEVALE**",
+          "Gianluca **BUSSOLA**",
+          "Bruno **FIORI**"
+        ],
+        [
+          "Fabio **BALLESTRIERO**",
+          "Elisabetta **BEVILACQUA**"
+        ],
+        [
+          "Gianna **COMBI**",
+          "Franca **CESATI**"
+        ]
+      ]
+    }
+  ],
+  "scheda": {
+    "spettacolo": "Quel simpatico commendatore, commedia brillante in tre atti",
+    "compagnia": "Compagnia Teatrale Gravellonese",
+    "regia": "Daniele Polato",
+    "date": "24 – 25 – 26 febbraio e 3 – 4 – 5 marzo 1995, ore 21",
+    "teatro": "Teatro San Faustino, Gravellona Lomellina",
+    "locandina": "Foto di bacheca <code>IMG_20230320_170743509.jpg</code>",
+    "autore": "Giuseppe Barbavara",
+    "video": "https://www.youtube.com/watch?v=Gg0KwEy_QA0"
+  }
+}

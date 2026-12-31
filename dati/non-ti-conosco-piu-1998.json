@@ -1,0 +1,185 @@
+{
+  "id": "non-ti-conosco-piu-1998",
+  "teatro": "SAN FAUSTINO",
+  "luogo": "Gravellona Lomellina",
+  "compagnia": [
+    "Compagnia",
+    "Teatrale",
+    "Gravellonese"
+  ],
+  "presenta": "presenta",
+  "libero": true,
+  "layout": "fitto",
+  "corpoFitto": 5.09,
+  "colori": {
+    "sfondo": "#dccb4a",
+    "testo": "#23201a"
+  },
+  "titolo": {
+    "righe": [
+      "Non ti conosco più"
+    ]
+  },
+  "blocchi": [
+    {
+      "tipo": "riquadro",
+      "classe": "testa",
+      "blocchi": [
+        {
+          "tipo": "testo",
+          "testo": "TEATRO “SAN FAUSTINO”",
+          "classe": "deco grande"
+        },
+        {
+          "tipo": "testo",
+          "testo": "GRAVELLONA LOMELLINA",
+          "classe": "deco"
+        },
+        {
+          "tipo": "testo",
+          "testo": "16 - 17 - 23 MAGGIO 1998 - ORE 21,15",
+          "classe": "deco media"
+        }
+      ]
+    },
+    {
+      "tipo": "testo",
+      "testo": "La",
+      "corsivo": true,
+      "corpo": 1.3
+    },
+    {
+      "tipo": "testo",
+      "testo": "COMPAGNIA TEATRALE<br>GRAVELLONESE",
+      "forte": true,
+      "classe": "compagnia-testo"
+    },
+    {
+      "tipo": "testo",
+      "testo": "presenta",
+      "corsivo": true,
+      "corpo": 1.1
+    },
+    {
+      "tipo": "riquadro",
+      "classe": "autore-box",
+      "blocchi": [
+        {
+          "tipo": "testo",
+          "testo": "DI ALDO DE BENEDETTI",
+          "forte": true
+        }
+      ]
+    },
+    {
+      "tipo": "riquadro",
+      "classe": "titolo-box",
+      "blocchi": [
+        {
+          "tipo": "testo",
+          "testo": "NON TI CONOSCO PIU’",
+          "classe": "hobo"
+        }
+      ]
+    },
+    {
+      "tipo": "riquadro",
+      "classe": "genere-box",
+      "blocchi": [
+        {
+          "tipo": "testo",
+          "testo": "Commedia brillante in tre atti",
+          "classe": "genere-nt"
+        }
+      ]
+    },
+    {
+      "tipo": "testo",
+      "testo": "PERSONAGGI ED INTERPRETI",
+      "classe": "bonum"
+    },
+    {
+      "tipo": "personaggi",
+      "voci": [
+        {
+          "chi": "Luisa Malpieri",
+          "cosa": "Margherita Baratti"
+        },
+        {
+          "chi": "Paolo Malpieri",
+          "cosa": "Marco Slanzi"
+        },
+        {
+          "chi": "Alberto Spinelli",
+          "cosa": "Dino Chittoglio"
+        },
+        {
+          "chi": "Clotilde Lawrance",
+          "cosa": "Maria Grazia Volpi"
+        },
+        {
+          "chi": "Evelina Lawrance",
+          "cosa": "Elisabetta Piana"
+        },
+        {
+          "chi": "Luisetta Bandinelli",
+          "cosa": "Ilenia Trovati"
+        },
+        {
+          "chi": "Francesco",
+          "cosa": "Alessandro Fasoli"
+        },
+        {
+          "chi": "Adele",
+          "cosa": "Valeria Bergantin"
+        },
+        {
+          "chi": "Rosa",
+          "cosa": "Cinzia Caputo"
+        }
+      ],
+      "colonne": 1
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "testo",
+      "testo": "REGIA DI NANDO CARNEVALE",
+      "classe": "hobo regia-nt"
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "riquadro",
+      "classe": "quinte",
+      "blocchi": [
+        {
+          "tipo": "testo",
+          "testo": "Enzio Stangalino<br>Gianna Combi<br>Fabrizio Cedrino",
+          "allinea": "destra"
+        },
+        {
+          "tipo": "testo",
+          "testo": "DIETRO<br>LE QUINTE",
+          "classe": "bonum"
+        },
+        {
+          "tipo": "testo",
+          "testo": "Gianluca Bussola<br>Costanza Viti<br>Maurizio Zambelli<br>Elisabetta Bevilacqua",
+          "classe": "sinistra"
+        }
+      ]
+    }
+  ],
+  "scheda": {
+    "spettacolo": "Non ti conosco più, commedia brillante in tre atti",
+    "compagnia": "Compagnia Teatrale Gravellonese",
+    "regia": "Nando Carnevale",
+    "date": "16 – 17 – 23 maggio 1998, ore 21.15",
+    "teatro": "Teatro San Faustino, Gravellona Lomellina",
+    "locandina": "Foto di bacheca <code>IMG_20230320_170551869.jpg</code>",
+    "autore": "Aldo De Benedetti"
+  }
+}

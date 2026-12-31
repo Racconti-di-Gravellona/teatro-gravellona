@@ -1,0 +1,83 @@
+{
+  "id": "imprumesa-1994",
+  "teatro": "SAN FAUSTINO",
+  "luogo": "Gravellona Lomellina",
+  "compagnia": [
+    "Compagnia",
+    "Teatrale",
+    "Gravellonese"
+  ],
+  "presenta": "presenta",
+  "layout": "fitto",
+  "corpoFitto": 4.2,
+  "prefisso": "Cinema Teatro",
+  "colori": {
+    "sfondo": "#d5dc2c",
+    "testo": "#1f5c40"
+  },
+  "data": "5 — 6 — 11 — 12 — 13<br>febbraio 1994",
+  "ora": "ore 21.15",
+  "titolo": {
+    "righe": [
+      "L’Imprumèsa"
+    ],
+    "sotto": "I Promessi Sposi"
+  },
+  "blocchi": [
+    {
+      "tipo": "testo",
+      "testo": "In dialetto gravellonese",
+      "maiuscolo": true,
+      "corpo": 1.05
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "testo",
+      "testo": "Riduzione in due atti con:",
+      "corsivo": true,
+      "maiuscolo": true,
+      "classe": "occhiello"
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "cast",
+      "etichetta": null,
+      "stile": "scala",
+      "voci": [
+        "Fabio **BALLESTRIERO**",
+        "Angelo **BARBÈ**",
+        "Dino **CHITTOGLIO**",
+        "Pia **DELFINI**",
+        "Rosanna **FASSINA**",
+        "Gianni **MAININO**",
+        "Anna **MERLO**",
+        "Emanuele **MORETTO**",
+        "Achille **PALLADINI**",
+        "Marco **SLANZI**",
+        "Carlo Alberto **TRAVAGLINO**",
+        "Sergio **TRAVAGLINO**"
+      ]
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "testo",
+      "testo": "REGIA di ENZIO STANGALINO",
+      "corpo": 1.3
+    }
+  ],
+  "scheda": {
+    "spettacolo": "L'Imprumèsa (I Promessi Sposi), riduzione in dialetto gravellonese in due atti",
+    "compagnia": "Compagnia Teatrale Gravellonese",
+    "regia": "Enzio Stangalino",
+    "date": "5 – 6 – 11 – 12 – 13 febbraio 1994, ore 21.15",
+    "teatro": "Teatro San Faustino, Gravellona Lomellina",
+    "locandina": "Foto di bacheca <code>IMG_20230320_170522519.jpg</code>",
+    "video": "https://www.youtube.com/watch?v=nwCYwToBDrw"
+  }
+}

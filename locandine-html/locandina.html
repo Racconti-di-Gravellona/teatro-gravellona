@@ -83,14 +83,20 @@
         const ul = el('ul', 'nomi diagonali');
         (b.voci || []).forEach(v => ul.appendChild(el('li', null, md(v))));
         sezione.appendChild(ul);
+      } else if (b.stile === 'scala') {
+        // un nome per riga, ognuno un po' più a destra del precedente
+        const ul = el('ul', 'scala');
+        ul.style.setProperty('--n', b.voci.length - 1);
+        b.voci.forEach((v, i) => { const li = el('li', null, md(v)); li.style.setProperty('--i', i); ul.appendChild(li); });
+        sezione.appendChild(ul);
       } else {
-        const div = el('div', 'colonne' + (b.sfalsate ? ' sfalsate' : ''));
+        const div = el('div', 'colonne' + (b.sfalsate ? ' sfalsate' : '') + (b.colonne === 2 ? ' due' : ''));
         (b.gruppi || [b.voci || []]).forEach(g => {
           const ul = el('ul');
           g.forEach(v => ul.appendChild(el('li', null, md(v))));
           div.appendChild(ul);
         });
-        if (b.voci) {
+        if (b.voci && b.gruppi) {
           const ul = el('ul');
           b.voci.forEach(v => ul.appendChild(el('li', null, md(v))));
           div.appendChild(ul);
@@ -133,7 +139,9 @@
       b.font || 'sans',
       b.forte ? 'forte' : '',
       b.maiuscolo ? 'maiuscolo' : '',
-      b.spaziato ? 'spaziato' : ''
+      b.spaziato ? 'spaziato' : '',
+      b.corsivo ? 'corsivo' : '',
+      b.classe || ''
     ].filter(Boolean).join(' ');
 
     function bloccoTesto(b) {
@@ -187,6 +195,19 @@
 
     const tipi = {
       filo: () => el('div', 'filo'),
+      nastro: b => {
+        const s = el('section', 'compagnia');
+        s.appendChild(el('p', 'la', 'La'));
+        s.appendChild(el('div', 'nastro-segnaposto'));
+        s.appendChild(el('p', 'presenta', 'presenta'));
+        return s;
+      },
+      // gruppo di blocchi in un riquadro (bordo o sfumatura, secondo il CSS)
+      riquadro: b => {
+        const s = el('section', 'riquadro ' + (b.classe || ''));
+        (b.blocchi || []).forEach(x => s.appendChild(tipi[x.tipo]({ ...x, dati: b.dati })));
+        return s;
+      },
       testata: bloccoTestata,
       cast: bloccoCast,
       personaggi: bloccoPersonaggi,
@@ -203,6 +224,7 @@
       document.title = (d.titolo.righe || []).join(' ') + ' — Locandine dei teatri di Gravellona';
 
       foglio.className = 'locandina' + (d.layout === 'fitto' ? ' fitto' : '');
+      foglio.dataset.id = d.id;
       foglio.style.setProperty('--inchiostro', d.colori.sfondo);
       foglio.style.setProperty('--carta', d.colori.testo);
       if (d.corpoFitto) foglio.style.setProperty('--corpo-fitto', d.corpoFitto);
@@ -211,6 +233,8 @@
         foglio.style.setProperty('--foglio-c', d.formato.latoCorto);
       }
       foglio.setAttribute('aria-label', 'Locandina: ' + (d.titolo.righe || []).join(' '));
+
+      if (d.libero) d = { ...d, testata: false, data: null, nastro: false };
 
       // augurio in testa (manifesti di fine anno)
       if (d.augurio) foglio.appendChild(bloccoTesto({ ...d.augurio, dati: d }));
@@ -253,7 +277,8 @@
       titolo.appendChild(el('h1', classiTitolo, prima + (resto ? '<br>' + resto : '')));
       if (d.autore) titolo.appendChild(el('p', 'autore', esc(d.autore)));
       if (d.descrizione) titolo.appendChild(el('p', 'genere', esc(d.descrizione)));
-      foglio.appendChild(titolo);
+      if (d.titolo.sotto) titolo.appendChild(el('p', 'sotto', esc(d.titolo.sotto)));
+      if (!d.libero) foglio.appendChild(titolo);
 
       // blocchi
       (d.blocchi || []).forEach(b => {
@@ -270,7 +295,8 @@
           ['Spettacolo', d.scheda.spettacolo], ['Autore', d.scheda.autore],
           ['Compagnia', d.scheda.compagnia], ['Regia', d.scheda.regia],
           ['Date', d.scheda.date + (d.scheda.dubbio ? '<br><span class="dubbio">' + esc(d.scheda.dubbio) + '</span>' : '')],
-          ['Teatro', d.scheda.teatro], ['Locandina', d.scheda.locandina]
+          ['Teatro', d.scheda.teatro], ['Locandina', d.scheda.locandina],
+          ['Video', d.scheda.video && '<a href="' + d.scheda.video + '">Guarda lo spettacolo su YouTube</a>']
         ];
         voci.forEach(([k, v]) => { if (v) html += '<dt>' + k + '</dt><dd>' + v + '</dd>'; });
         html += '</dl>';
@@ -290,7 +316,7 @@
         scheda.hidden = false;
       }
 
-      return segnaposto;
+      return [...foglio.querySelectorAll('.nastro-segnaposto')];
     }
 
     // ---------------------------------------------------------------- avvio
@@ -303,8 +329,7 @@
       }
       try {
         const d = await (await fetch('../dati/' + id + '.json')).json();
-        const segnaposto = componi(d);
-        if (segnaposto) segnaposto.replaceWith(await nastro(d.compagnia || ['Compagnia', 'Teatrale', 'Gravellonese']));
+        for (const s of componi(d)) s.replaceWith(await nastro(d.compagnia || ['Compagnia', 'Teatrale', 'Gravellonese']));
 
         if (solo) document.body.classList.add('solo');
 
