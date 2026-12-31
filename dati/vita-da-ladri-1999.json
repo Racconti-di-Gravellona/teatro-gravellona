@@ -1,0 +1,136 @@
+{
+  "id": "vita-da-ladri-1999",
+  "teatro": "SAN FAUSTINO",
+  "luogo": "Gravellona Lomellina",
+  "compagnia": [
+    "Compagnia",
+    "Teatrale",
+    "Gravellonese"
+  ],
+  "presenta": "presenta",
+  "layout": "fitto",
+  "corpoFitto": 3.4,
+  "colori": {
+    "sfondo": "#e9e3cc",
+    "testo": "#22201c"
+  },
+  "data": "11-18-19 dicembre 1999",
+  "ora": "ore 21.15",
+  "titolo": {
+    "righe": [
+      "Vita da ladri"
+    ]
+  },
+  "autore": "di GIUSEPPE BARBAVARA",
+  "descrizione": "Commedia dialettale in due atti",
+  "blocchi": [
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "testo",
+      "testo": "Interpreti",
+      "corsivo": true,
+      "maiuscolo": true,
+      "classe": "occhiello"
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "cast",
+      "etichetta": null,
+      "colonne": 2,
+      "gruppi": [
+        [
+          "Dino **CHITTOGLIO**",
+          "Anna **MERLO**",
+          "Angelo **BARBÈ**",
+          "Massimo **MORTARINO**",
+          "Gian Domenico **DE SANTIS**",
+          "Matteo **MEGAZZINI**",
+          "Nicola **SILVA**",
+          "Fabrizio **CEDRINO**"
+        ],
+        [
+          "Martina **FAGNANI**",
+          "Valentina **MORETTO**",
+          "Maria Teresa **PORTARENA**",
+          "Ilaria **DE SANTIS**",
+          "Esposito **LORENZA**",
+          "Michela **PISCITELLO**",
+          "Giorgio **PALLADINI**",
+          "Nicola **BIO**"
+        ]
+      ]
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "testo",
+      "testo": "Dietro le quinte",
+      "corsivo": true,
+      "maiuscolo": true,
+      "classe": "occhiello"
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "tecnici",
+      "voci": [
+        {
+          "chi": "Audio e musica:",
+          "cosa": "Gianluca **BUSSOLA** - Costanza **VITI** - Carlo Alberto **TRAVAGLINO**"
+        },
+        {
+          "chi": "Luci:",
+          "cosa": "Gilberto **VESCOVO**"
+        },
+        {
+          "chi": "Scenografia e coreografia:",
+          "cosa": "Fabrizio **PIO** - Erminio **MORETTO** - Bruno **FIORI**"
+        },
+        {
+          "chi": "Trucco:",
+          "cosa": "Gianna **COMBI** - Elisabetta **BEVILACQUA**"
+        },
+        {
+          "chi": "Costumi:",
+          "cosa": "Anna **FERRI**"
+        },
+        {
+          "chi": "Coordinatore:",
+          "cosa": "Antonio **PORTARENA**"
+        }
+      ],
+      "colonne": 1
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "testo",
+      "testo": "PREVENDITA BIGLIETTI presso CARTOLERIA ANNA"
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "testo",
+      "testo": "POSTO UNICO L. 12.000",
+      "forte": true,
+      "corpo": 1.1
+    }
+  ],
+  "scheda": {
+    "spettacolo": "Vita da ladri, commedia dialettale in due atti",
+    "compagnia": "Compagnia Teatrale Gravellonese",
+    "regia": "non indicata sul manifesto",
+    "date": "11 – 18 – 19 dicembre 1999, ore 21.15",
+    "teatro": "Teatro San Faustino, Gravellona Lomellina",
+    "locandina": "Foto di bacheca <code>IMG_20230320_170621410.jpg</code>",
+    "autore": "Giuseppe Barbavara"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "such-e-amlon-1995",
+  "teatro": "SAN FAUSTINO",
+  "luogo": "Gravellona Lomellina",
+  "compagnia": [
+    "Compagnia",
+    "Teatrale",
+    "Gravellonese"
+  ],
+  "presenta": "presenta",
+  "layout": "fitto",
+  "corpoFitto": 4.22,
+  "colori": {
+    "sfondo": "#2b2927",
+    "testo": "#f3f0ea"
+  },
+  "data": "3-4-9-10-11 giugno '95",
+  "ora": "ore 21.15",
+  "titolo": {
+    "righe": [
+      "SÜCH e AMLON",
+      "LA SÒ STAGION"
+    ]
+  },
+  "descrizione": "Scherzo comico dialettale in due atti",
+  "blocchi": [
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "testo",
+      "testo": "Sul palcoscenico:",
+      "corsivo": true,
+      "maiuscolo": true,
+      "classe": "occhiello"
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "cast",
+      "etichetta": null,
+      "gruppi": [
+        [
+          "Gianni **MAININO**",
+          "Fabio **BALLESTRIERO**",
+          "Giandomenico **DE SANTIS**",
+          "Angelo **BARBÈ**"
+        ],
+        [
+          "Sergio **TRAVAGLINO**",
+          "Enzio **STANGALINO**",
+          "Emanuele **MORETTO**",
+          "Marco **SLANZI**"
+        ],
+        [
+          "Dino **CHITTOGLIO**",
+          "Laura **GUIDA**",
+          "Pia **DELFINI**",
+          "Moreno **BARBÈ**"
+        ]
+      ]
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "testo",
+      "testo": "Regia di:",
+      "corsivo": true,
+      "maiuscolo": true,
+      "classe": "occhiello"
+    },
+    {
+      "tipo": "testo",
+      "testo": "NANDO CARNEVALE  ENZIO STANGALINO",
+      "corpo": 1.3
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "tecnici",
+      "voci": [
+        {
+          "chi": "Alle tastiere",
+          "cosa": "Faustino **TRAVAGLINO**"
+        },
+        {
+          "chi": "Aiuto regista",
+          "cosa": "Daniele **POLATO**"
+        },
+        {
+          "chi": "Coreografie - Scenografie",
+          "cosa": "Donato **MELITO**"
+        },
+        {
+          "chi": "Audio e luci",
+          "cosa": "Gianluca **BUSSOLA**"
+        },
+        {
+          "chi": "Parrucchiere e trucco",
+          "cosa": "Gianna **COMBI**<br>Elisabetta **BEVILACQUA**<br>Franca **CESATI**"
+        },
+        {
+          "chi": "Costumiste",
+          "cosa": "Giovanna **CURTI** - Ada **SARTORIS**<br>Liliana **MANTEGAZZA** - Anna **FERRI**"
+        }
+      ],
+      "colonne": 2
+    }
+  ],
+  "scheda": {
+    "spettacolo": "Süch e Amlon la sò stagion, scherzo comico dialettale in due atti",
+    "compagnia": "Compagnia Teatrale Gravellonese",
+    "regia": "Nando Carnevale ed Enzio Stangalino",
+    "date": "3 – 4 – 9 – 10 – 11 giugno 1995, ore 21.15",
+    "teatro": "Teatro San Faustino, Gravellona Lomellina",
+    "locandina": "Foto di bacheca <code>IMG_20230109_093745255.jpg</code>",
+    "video": "https://www.youtube.com/watch?v=zBU1bhktqZI"
+  }
+}

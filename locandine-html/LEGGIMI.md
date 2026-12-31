@@ -7,7 +7,7 @@ pagina HTML che compone il manifesto leggendo un file JSON, in formato
 stampabile.
 
 - `locandina.html` — la pagina che compone il manifesto
-- `index.html` — galleria delle locandine disponibili
+- `../index.html` — la home, con la galleria delle locandine
 - `../dati/*.json` — i dati: titolo, cast, tecnici, colori
 - `../assets/locandina.css` — il foglio di stile comune
 - `../assets/fonts/` — i caratteri (licenze in `../assets/fonts/LICENZE.md`)
@@ -33,7 +33,8 @@ Sul sito pubblicato (GitHub Pages) il problema non esiste.
    carta è lucida o la prospettiva forte («ABRARDI» per Abbradi, «MAGNACHI»
    per Magnaghi). Non si aggiunge nulla che non sia stampato sul manifesto.
 3. Scrivere `dati/<anno>-<mese>_<titolo>.json` (vedi lo schema sotto).
-4. Aggiungere una voce in `index.html` (una `figure` come le altre).
+4. Aggiungere una voce in `../index.html` (una `figure` come le altre, nella
+   sezione «Locandine ricostruite»).
 
 Nient'altro: la pagina non va toccata.
 

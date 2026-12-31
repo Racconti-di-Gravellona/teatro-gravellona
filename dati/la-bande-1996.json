@@ -19,7 +19,7 @@
       "stile": "colonne",
       "sfalsate": true,
       "gruppi": [
-        ["Ilaria **Abbradi**", "Angelo **Barbè**", "Fabrizio **Cedrino**", "Dino **Chittoglio**"],
+        ["Ilaria **Abrardi**", "Angelo **Barbè**", "Fabrizio **Cedrino**", "Dino **Chittoglio**"],
         ["Pia **Delfini**", "Giandomenico **De Santis**", "Alessandro **Fasoli**"],
         ["Francesco **Nipoti**", "Marco **Slanzi**", "Samuele **Spina**", "Enzio **Stangalino**"]
       ]
@@ -59,6 +59,7 @@
     }
   ],
   "scheda": {
+    "video": "https://www.youtube.com/watch?v=urbjhDjg738",
     "spettacolo": "La Bandè ad San Valentin — quasi musical comico dialettale in due atti",
     "compagnia": "Compagnia Teatrale Gravellonese",
     "regia": "Nando Carnevale ed Enzio Stangalino",

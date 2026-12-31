@@ -1044,3 +1044,185 @@ body.solo .temi {
 .locandina .etichetta.bloccata {
   margin-bottom: .8em
 }
+
+.scheda dd a {
+  color: #e5b98a
+}
+
+/* ==========================================================================
+   Caratteri confrontati con le foto (31/12/2026). Il grosso dei manifesti
+   1984-1997 è in Helvetica; il 2005 è in Cooper Black e Tahoma.
+   ========================================================================== */
+@font-face { font-family: "Heros"; src: url("fonts/texgyreheros-regular.otf"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "Heros"; src: url("fonts/texgyreheros-italic.otf"); font-weight: 400; font-style: italic; font-display: swap }
+@font-face { font-family: "Heros"; src: url("fonts/texgyreheros-bold.otf"); font-weight: 700; font-style: normal; font-display: swap }
+@font-face { font-family: "Heros"; src: url("fonts/texgyreheros-bolditalic.otf"); font-weight: 700; font-style: italic; font-display: swap }
+@font-face { font-family: "Heros Nero"; src: url("fonts/texgyreheros-bold.otf"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "Caprasimo"; src: url("fonts/caprasimo-400.woff2"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "Open Sans"; src: url("fonts/opensans-400.woff2"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "Open Sans"; src: url("fonts/opensans-400i.woff2"); font-weight: 400; font-style: italic; font-display: swap }
+@font-face { font-family: "Open Sans"; src: url("fonts/opensans-700.woff2"); font-weight: 700; font-style: normal; font-display: swap }
+
+.locandina {
+  --sans: "Heros", Helvetica, Arial, sans-serif;
+  --cond: "Heros Nero", Helvetica, Arial, sans-serif;
+  --corsivo: "Tinos", "Times New Roman", serif;
+}
+
+.locandina .testata .teatro, .locandina .testata .teatro .nome { font-weight: 400; letter-spacing: 0 }
+.locandina .testata .luogo { font-weight: 700; font-size: .95em; letter-spacing: .005em }
+.locandina .quando .data { font-size: 3.5em; letter-spacing: 0 }
+.locandina.fitto .quando .data { font-size: 3.1em }
+.locandina .quando .ora, .locandina.fitto .quando .ora { font-family: var(--sans); font-style: normal; font-weight: 700; letter-spacing: 0 }
+.locandina .compagnia .la, .locandina .compagnia .presenta { font-family: var(--sans); font-style: italic }
+.locandina .nastro .titolare { font-weight: 700; letter-spacing: .01em; text-indent: 0 }
+.locandina .titolo .autore { font-family: var(--serif); font-style: normal }
+.locandina .titolo .genere { font-family: var(--sans); font-weight: 400; font-size: 1.1em; letter-spacing: 0; text-indent: 0 }
+.locandina .etichetta { font-weight: 400; font-style: italic; font-size: .95em; letter-spacing: .02em; text-indent: 0 }
+.locandina .regia { font-family: var(--sans); font-style: normal; font-size: 1.45em }
+.locandina .regia b { font-weight: 400; font-size: 1em; letter-spacing: .01em; vertical-align: baseline }
+
+/* nomi: «Cinzia CAPUTO», nome in tondo e cognome maiuscolo */
+.locandina .ruolo .nomi li, .locandina .colonne, .locandina .riga-nomi, .locandina .coppie,
+.locandina .tecnici .nomi, .locandina .personaggi .cosa { text-transform: none; letter-spacing: .01em }
+.locandina .ruolo .nomi li b, .locandina .colonne b, .locandina .riga-nomi b, .locandina .coppie b,
+.locandina .tecnici .nomi b, .locandina .personaggi .cosa b { text-transform: uppercase; font-weight: inherit; letter-spacing: 0 }
+.locandina .personaggi .cosa { font-weight: 700 }
+.locandina .fornitore, .locandina .prevendita { letter-spacing: .01em }
+.locandina .prevendita .prezzo { font-family: var(--sans); font-weight: 700 }
+
+/* 1996, La Bandë: titolo e genere in neretto, «REGIA:» in corsivo */
+.locandina[data-id="la-bande-1996"] .titolo .testo { font-family: var(--sans); font-size: 2.6em }
+.locandina[data-id="la-bande-1996"] .titolo .genere { font-weight: 700; font-size: .95em }
+.locandina[data-id="la-bande-1996"] .regia { font-size: 1.25em }
+
+/* 1997, Al Paradis: titolo in corsivo chiaro */
+.locandina[data-id="al-paradis-1997"] .titolo .testo { font-style: italic; font-weight: 400; font-size: 3.5em; letter-spacing: .01em }
+
+/* 1984, Inferno 2000: tutto in Helvetica tondo */
+.locandina[data-id="inferno-2000-1984"] .testata .teatro,
+.locandina[data-id="inferno-2000-1984"] .testata .teatro .nome { font-weight: 700; font-size: 2em; text-transform: uppercase }
+.locandina[data-id="inferno-2000-1984"] .quando .data { font-family: var(--sans); font-size: 1.9em; line-height: 1.2 }
+.locandina[data-id="inferno-2000-1984"] .titolo .testo.cond { font-size: 4.3em }
+.locandina[data-id="inferno-2000-1984"] .etichetta { font-style: normal; font-size: 1.15em }
+.locandina[data-id="inferno-2000-1984"] .personaggi .chi { font-family: var(--sans); font-style: normal; text-align: left }
+.locandina[data-id="inferno-2000-1984"] .personaggi .cosa { font-weight: 400 }
+
+/* 2005, Magnacan: Cooper Black in testa e nel titolo, Tahoma nel cast */
+.locandina[data-id="magnacan-2005"] .testata .teatro,
+.locandina[data-id="magnacan-2005"] .testata .teatro .nome,
+.locandina[data-id="magnacan-2005"] .testata .luogo,
+.locandina[data-id="magnacan-2005"] .compagnia .presenta,
+.locandina[data-id="magnacan-2005"] .titolo .testo,
+.locandina[data-id="magnacan-2005"] .titolo .autore,
+.locandina[data-id="magnacan-2005"] .titolo .genere { font-family: "Caprasimo", serif; font-style: normal; font-weight: 400; text-transform: none }
+.locandina[data-id="magnacan-2005"] .testata .luogo { font-size: 1.3em }
+.locandina[data-id="magnacan-2005"] .titolo .testo { font-size: 2.3em; line-height: 1.15; letter-spacing: .04em }
+.locandina[data-id="magnacan-2005"] .compagnia .presenta { font-size: 1.1em }
+.locandina[data-id="magnacan-2005"] :is(.colonne, .coppie, .etichetta, .regia, .prevendita) { font-family: "Open Sans", Tahoma, sans-serif; font-style: normal }
+.locandina[data-id="magnacan-2005"] :is(.colonne, .coppie) b { text-transform: none }
+.locandina[data-id="magnacan-2005"] .coppie .chi { font-weight: 400; font-style: italic }
+
+.locandina[data-id="inferno-2000-1984"] .testata .teatro,
+.locandina[data-id="inferno-2000-1984"] .testata .teatro .nome { font-size: 1.45em; white-space: nowrap }
+.locandina[data-id="inferno-2000-1984"] .personaggi .cosa b { text-transform: none }
+.locandina[data-id="inferno-2000-1984"] .coppie .cosa,
+.locandina[data-id="inferno-2000-1984"] .coppie .cosa b { text-transform: uppercase }
+.locandina .tecnici .nomi li { gap: .28em }
+
+/* 1997, Tredici a tavola: personaggi in Helvetica corsivo, titolo più grande */
+.locandina[data-id="tredici-a-tavola-1997"] .personaggi .chi { font-family: var(--sans) }
+.locandina[data-id="tredici-a-tavola-1997"] .titolo .testo { font-size: 3.4em }
+
+/* ==========================================================================
+   Ricostruzioni 1994-2009: ogni manifesto ha il SUO carattere da titolo.
+   ========================================================================== */
+@font-face { font-family: "Limelight"; src: url("fonts/limelight.woff2"); font-display: swap }
+@font-face { font-family: "Overlock"; src: url("fonts/overlock.woff2"); font-display: swap }
+@font-face { font-family: "Bonum"; src: url("fonts/texgyrebonum-bold.otf"); font-display: swap }
+
+.locandina .testo-libero.corsivo { font-style: italic }
+.locandina .testo-libero.sans.corsivo { font-family: var(--sans) }
+.locandina .testo-libero.occhiello { font-size: .95em }
+.locandina .testo-libero + .filo, .locandina .riquadro + .testo-libero { margin-top: .6em }
+.locandina .colonne.due { grid-template-columns: 1fr 1fr }
+.locandina .testo-libero.sinistra { text-align: left }
+
+.locandina .scala { list-style: none; margin: .7em 0 0; text-align: left; font-family: var(--sans); font-size: .85em; font-weight: 700; line-height: 1.35 }
+.locandina .scala li { margin-left: calc((100% - 13em) * var(--i) / var(--n)); white-space: nowrap }
+.locandina .scala b { text-transform: uppercase }
+
+/* 1994: titolo Times in salita, sottotitolo a destra */
+.locandina[data-id="imprumesa-1994"] .titolo .testo { font-size: 4.4em; text-transform: uppercase; transform: skewY(-6deg); margin-top: .35em }
+.locandina[data-id="imprumesa-1994"] .titolo .sotto { font-family: var(--serif); font-weight: 700; font-size: 1.2em; text-align: right; text-transform: uppercase; margin-top: -.2em }
+
+/* 1995 Commendatore: Times neretto, grande */
+.locandina[data-id="commendatore-1995"] .titolo .testo { font-size: 3.5em }
+.locandina[data-id="commendatore-1995"] .quando .data { font-size: 2.9em; white-space: pre-wrap; line-height: 1.05 }
+
+/* 1995 Süch: Times corsivo chiaro */
+.locandina[data-id="such-e-amlon-1995"] .titolo .testo { font-style: italic; font-weight: 400; font-size: 3.6em; line-height: 1; text-transform: none }
+
+/* 1999 Vita da ladri: Times neretto */
+.locandina[data-id="vita-da-ladri-1999"] .titolo .testo { font-size: 4.2em }
+.locandina[data-id="vita-da-ladri-1999"] .titolo .autore { font-family: var(--sans); font-style: italic; font-weight: 400 }
+.locandina[data-id="vita-da-ladri-1999"] .coppie .chi { font-weight: 400; font-style: italic; text-transform: uppercase }
+
+/* 1998 Non ti conosco più: testata déco, titolo tipo Hobo, riquadri filettati */
+.locandina[data-id="non-ti-conosco-piu-1998"] .riquadro.testa { border: 1px solid; padding: .7em .4em; margin-bottom: .6em }
+.locandina[data-id="non-ti-conosco-piu-1998"] .deco { font-family: "Limelight", serif; margin-top: .3em }
+.locandina[data-id="non-ti-conosco-piu-1998"] .deco.grande { font-size: 2em; white-space: nowrap; margin-top: 0 }
+.locandina[data-id="non-ti-conosco-piu-1998"] .deco.media { font-size: 1.3em; white-space: nowrap }
+.locandina[data-id="non-ti-conosco-piu-1998"] .compagnia-testo { font-size: 1.9em; line-height: 1.15 }
+.locandina[data-id="non-ti-conosco-piu-1998"] .autore-box { border: 1px solid; width: 62%; margin: .5em auto; padding: 0 0 .4em }
+.locandina[data-id="non-ti-conosco-piu-1998"] .titolo-box { border: 1px solid; padding: .2em 0 .5em }
+.locandina[data-id="non-ti-conosco-piu-1998"] .hobo { font-family: "Overlock", sans-serif; font-weight: 400 }
+.locandina[data-id="non-ti-conosco-piu-1998"] .titolo-box .hobo { font-size: 3.3em; white-space: nowrap; line-height: 1 }
+.locandina[data-id="non-ti-conosco-piu-1998"] .regia-nt { font-size: 1.6em; margin: 0 !important }
+.locandina[data-id="non-ti-conosco-piu-1998"] .genere-box { background: rgba(0,0,0,.07); margin: .5em 0; padding-bottom: .4em }
+.locandina[data-id="non-ti-conosco-piu-1998"] .genere-nt { font-family: var(--serif); font-style: italic; font-weight: 700 }
+.locandina[data-id="non-ti-conosco-piu-1998"] .bonum { font-family: "Bonum", serif; text-transform: uppercase }
+.locandina[data-id="non-ti-conosco-piu-1998"] .personaggi { font-size: .95em }
+.locandina[data-id="non-ti-conosco-piu-1998"] .personaggi > div { grid-template-columns: 1fr 1fr; gap: 0 4em }
+.locandina[data-id="non-ti-conosco-piu-1998"] .personaggi .chi,
+.locandina[data-id="non-ti-conosco-piu-1998"] .personaggi .cosa { font-family: var(--sans); font-style: normal; font-weight: 400; text-transform: none }
+.locandina[data-id="non-ti-conosco-piu-1998"] .quinte { display: grid; grid-template-columns: 1fr auto 1fr; gap: 1em; align-items: start; font-size: .9em }
+
+/* 2008 e 2009: Arial su fasce sfumate, dal bianco in alto all'azzurro in basso */
+.locandina[data-id="moglie-con-i-baffi-2008"] { --sfuma: #b9dcd8 }
+.locandina[data-id="letto-ovale-2009"] { --sfuma: #b4d3e6; --margine-lato: 9 }
+.locandina .riquadro.sfumato { background: linear-gradient(to bottom, transparent 15%, var(--sfuma)); margin-top: .35em; padding: .45em .3em .55em }
+.locandina .riquadro.bordato { border: 1px solid #567 }
+.locandina[data-id="letto-ovale-2009"] .riquadro.sfumato { margin-left: calc(var(--unita) * -4); margin-right: calc(var(--unita) * -4) }
+.locandina .testa-sans { font-size: 2.2em }
+.locandina .titolo-sans { font-size: 1.85em; white-space: nowrap }
+.locandina[data-id="moglie-con-i-baffi-2008"] .compagnia, .locandina[data-id="letto-ovale-2009"] .compagnia { margin-top: .4em }
+.locandina[data-id="moglie-con-i-baffi-2008"] .nastro, .locandina[data-id="letto-ovale-2009"] .nastro { width: 11em }
+.locandina[data-id="moglie-con-i-baffi-2008"] .nastro .titolare, .locandina[data-id="letto-ovale-2009"] .nastro .titolare { font-size: .6em }
+.locandina[data-id="moglie-con-i-baffi-2008"] .colonne, .locandina[data-id="letto-ovale-2009"] .personaggi { text-align: left }
+.locandina[data-id="letto-ovale-2009"] .personaggi { font-size: 1em; font-weight: 700 }
+.locandina[data-id="letto-ovale-2009"] .personaggi > div { grid-template-columns: 1fr 1fr; gap: 0 1.5em }
+.locandina[data-id="letto-ovale-2009"] .personaggi .chi,
+.locandina[data-id="letto-ovale-2009"] .personaggi .cosa { font-family: var(--sans); font-style: normal; font-weight: 700; text-transform: none; text-align: left }
+.locandina[data-id="moglie-con-i-baffi-2008"] .coppie, .locandina[data-id="letto-ovale-2009"] .coppie { margin-top: 0 }
+
+/* carta bianca: niente ombre, le sole sfumature sono quelle delle fasce */
+.locandina[data-id="letto-ovale-2009"], .locandina[data-id="moglie-con-i-baffi-2008"] { --fondo: none }
+.locandina[data-id="vita-da-ladri-1999"] { --fondo: radial-gradient(120% 90% at 50% 45%, transparent 55%, rgba(90, 80, 40, .14)) }
+.locandina .filo { background: color-mix(in srgb, var(--carta) 55%, transparent) }
+.locandina .scala { font-size: 1em }
+.locandina[data-id="commendatore-1995"] .colonne,
+.locandina[data-id="such-e-amlon-1995"] .colonne,
+.locandina[data-id="vita-da-ladri-1999"] .colonne { font-size: 1em; margin-top: 0 }
+.locandina[data-id="vita-da-ladri-1999"] .coppie { font-size: .9em; margin-top: 0 }
+.locandina[data-id="commendatore-1995"] .filo + .testo-libero,
+.locandina[data-id="such-e-amlon-1995"] .filo + .testo-libero { margin-top: 0 !important }
+
+/* anteprime (?solo): il foglio sta tutto nel riquadro, anche se è stretto */
+body.solo .locandina { --larghezza: min(100vw, calc(100vh * var(--foglio-c) / var(--foglio-l))) }
+
+body.solo, html:has(body.solo) {
+  background: transparent
+}
+
+.locandina[data-id="letto-ovale-2009"] .coppie b { text-transform: none; font-weight: 700 }

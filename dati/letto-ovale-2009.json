@@ -1,0 +1,167 @@
+{
+  "id": "letto-ovale-2009",
+  "teatro": "SAN FAUSTINO",
+  "luogo": "Gravellona Lomellina",
+  "compagnia": [
+    "Compagnia",
+    "Teatrale",
+    "Gravellonese"
+  ],
+  "presenta": "presenta",
+  "libero": true,
+  "layout": "fitto",
+  "corpoFitto": 4.69,
+  "formato": {
+    "latoLungo": 297,
+    "latoCorto": 180
+  },
+  "colori": {
+    "sfondo": "#f6f5f0",
+    "testo": "#2a2a2c"
+  },
+  "titolo": {
+    "righe": [
+      "Il letto ovale"
+    ]
+  },
+  "blocchi": [
+    {
+      "tipo": "riquadro",
+      "classe": "sfumato",
+      "blocchi": [
+        {
+          "tipo": "testo",
+          "testo": "Presso il Teatro “SAN FAUSTINO”<br>GRAVELLONA LOMELLINA",
+          "corpo": 1.25
+        },
+        {
+          "tipo": "testo",
+          "testo": "SABATO 14 & 21 NOVEMBRE ORE 21,00<br>DOMENICA 29 NOVEMBRE ORE 15,30",
+          "forte": true,
+          "corpo": 1.05
+        }
+      ]
+    },
+    {
+      "tipo": "nastro"
+    },
+    {
+      "tipo": "filo"
+    },
+    {
+      "tipo": "riquadro",
+      "classe": "sfumato",
+      "blocchi": [
+        {
+          "tipo": "testo",
+          "testo": "“IL LETTO OVALE”",
+          "classe": "titolo-sans"
+        },
+        {
+          "tipo": "testo",
+          "testo": "di<br>Cooney e Chapman",
+          "corpo": 1.05
+        },
+        {
+          "tipo": "testo",
+          "testo": "Adattamento della “Associazione Piccola Scena”<br>di San Martino di Lupari (Pd)"
+        }
+      ]
+    },
+    {
+      "tipo": "riquadro",
+      "classe": "sfumato",
+      "blocchi": [
+        {
+          "tipo": "testo",
+          "testo": "PERSONAGGI E INTERPRETI",
+          "forte": true,
+          "corpo": 1.25
+        },
+        {
+          "tipo": "testo",
+          "testo": "(in ordine di apparizione)"
+        },
+        {
+          "tipo": "personaggi",
+          "voci": [
+            {
+              "chi": "Giovanna Lanza",
+              "cosa": "Ilenia Trovati"
+            },
+            {
+              "chi": "Alessio Balducci",
+              "cosa": "Matteo Garza"
+            },
+            {
+              "chi": "Silvia",
+              "cosa": "Anna Corniani"
+            },
+            {
+              "chi": "Linda Prandi",
+              "cosa": "Elena Mainino"
+            },
+            {
+              "chi": "Filippo Lanza",
+              "cosa": "Dino Chittoglio"
+            },
+            {
+              "chi": "Elvio Prandi",
+              "cosa": "Stefano Garza"
+            },
+            {
+              "chi": "Walter Tollardo",
+              "cosa": "Federico Piana"
+            },
+            {
+              "chi": "Sig.na Rossi",
+              "cosa": "Annalisa Varallo"
+            },
+            {
+              "chi": "Sig.na De Angelis",
+              "cosa": "Maria Teresa Portarena"
+            }
+          ],
+          "colonne": 1
+        },
+        {
+          "tipo": "testo",
+          "testo": "**REGIA :** Dino Chittoglio"
+        }
+      ]
+    },
+    {
+      "tipo": "riquadro",
+      "classe": "sfumato",
+      "blocchi": [
+        {
+          "tipo": "tecnici",
+          "voci": [
+            {
+              "chi": "Audio e Luci",
+              "cosa": "Gianluca Bussola-Fausta Rovaria<br>**Sartoria** : Anna Ferri"
+            },
+            {
+              "chi": "Parrucchiera e Trucco",
+              "cosa": "Stile & Moda<br>Elisabetta Bevilacqua"
+            }
+          ],
+          "colonne": 2
+        }
+      ]
+    },
+    {
+      "tipo": "testo",
+      "testo": "**Scenografie:** Guerino Piana, Daniele Polato"
+    }
+  ],
+  "scheda": {
+    "spettacolo": "Il letto ovale, di Cooney e Chapman (adattamento della Associazione Piccola Scena)",
+    "compagnia": "Compagnia Teatrale Gravellonese",
+    "regia": "Dino Chittoglio",
+    "date": "14 e 21 novembre ore 21, 29 novembre ore 15.30, 2009",
+    "teatro": "Teatro San Faustino, Gravellona Lomellina",
+    "locandina": "Foto di bacheca <code>IMG_20230320_170611420.jpg</code>",
+    "dubbio": "L'anno non è sul manifesto: è ricavato dal calendario e da un blog del novembre 2009"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": "moglie-con-i-baffi-2008",
+  "teatro": "SAN FAUSTINO",
+  "luogo": "Gravellona Lomellina",
+  "compagnia": [
+    "Compagnia",
+    "Teatrale",
+    "Gravellonese"
+  ],
+  "presenta": "presenta",
+  "libero": true,
+  "layout": "fitto",
+  "corpoFitto": 4.5,
+  "colori": {
+    "sfondo": "#fbfbf8",
+    "testo": "#242424"
+  },
+  "titolo": {
+    "righe": [
+      "Una moglie con i baffi"
+    ]
+  },
+  "blocchi": [
+    {
+      "tipo": "testo",
+      "testo": "Teatro “SAN FAUSTINO”",
+      "classe": "testa-sans"
+    },
+    {
+      "tipo": "testo",
+      "testo": "– GRAVELLONA LOMELLINA –",
+      "forte": true
+    },
+    {
+      "tipo": "riquadro",
+      "classe": "sfumato bordato",
+      "blocchi": [
+        {
+          "tipo": "testo",
+          "testo": "16 - 23 FEBBRAIO<br>01 MARZO<br>ORE 21,15",
+          "forte": true,
+          "corpo": 1.1
+        }
+      ]
+    },
+    {
+      "tipo": "nastro"
+    },
+    {
+      "tipo": "riquadro",
+      "classe": "sfumato",
+      "blocchi": [
+        {
+          "tipo": "testo",
+          "testo": "“UNA MOGLIE CON I BAFFI”",
+          "classe": "titolo-sans"
+        },
+        {
+          "tipo": "testo",
+          "testo": "di<br>Raffy Shart<br>Traduzione e adattamento<br>Enrico Vaime"
+        }
+      ]
+    },
+    {
+      "tipo": "riquadro",
+      "classe": "sfumato",
+      "blocchi": [
+        {
+          "tipo": "testo",
+          "testo": "PERSONAGGI E INTERPRETI",
+          "forte": true,
+          "corpo": 1.2
+        },
+        {
+          "tipo": "cast",
+          "etichetta": null,
+          "colonne": 2,
+          "gruppi": [
+            [
+              "Giorgio Audifredi",
+              "Mirella Audifredi",
+              "Dino Conilli",
+              "Caterina Karagheorgovic",
+              "Ugo Pizzaballa",
+              "Teresa Pizzaballa",
+              "Ruggero Karagheorgovic"
+            ],
+            [
+              "Stefano Garza",
+              "Ilenia Trovati",
+              "Dino Chittoglio",
+              "Margherita Baratti",
+              "Piercarlo Lino",
+              "Annalisa Varallo",
+              "Fabio Loi"
+            ]
+          ]
+        },
+        {
+          "tipo": "testo",
+          "testo": "REGIA : NANDO CARNEVALE",
+          "forte": true
+        }
+      ]
+    },
+    {
+      "tipo": "riquadro",
+      "classe": "sfumato",
+      "blocchi": [
+        {
+          "tipo": "tecnici",
+          "voci": [
+            {
+              "chi": "Luci e Audio",
+              "cosa": "Gilberto Vescovo - Federico Piana"
+            },
+            {
+              "chi": "Parrucchiera e Trucco",
+              "cosa": "Stile & Moda<br>Elisabetta Bevilacqua"
+            }
+          ],
+          "colonne": 2
+        }
+      ]
+    },
+    {
+      "tipo": "riquadro",
+      "classe": "sfumato",
+      "blocchi": [
+        {
+          "tipo": "testo",
+          "testo": "**Scenografie:** Daniele Polato, Guerino Piana, Enrico Palermo"
+        },
+        {
+          "tipo": "testo",
+          "testo": "**Prevendita presso** : Tabaccheria di Piazza Delucca"
+        },
+        {
+          "tipo": "testo",
+          "testo": "POSTO UNICO 7,00€",
+          "forte": true
+        }
+      ]
+    },
+    {
+      "tipo": "riquadro",
+      "classe": "sfumato",
+      "blocchi": [
+        {
+          "tipo": "testo",
+          "testo": "**SOGESI** — pensiero e tecnologie"
+        },
+        {
+          "tipo": "testo",
+          "testo": "Via Trieste, 14 27029 Vigevano PV - Tel. 0381 691010 r.a. Fax 0381 691020",
+          "corpo": 0.8
+        }
+      ]
+    }
+  ],
+  "scheda": {
+    "spettacolo": "Una moglie con i baffi, di Raffy Shart (traduzione e adattamento di Enrico Vaime)",
+    "compagnia": "Compagnia Teatrale Gravellonese",
+    "regia": "Nando Carnevale",
+    "date": "16 e 23 febbraio, 1 marzo 2008, ore 21,15",
+    "teatro": "Teatro San Faustino, Gravellona Lomellina",
+    "locandina": "Foto di bacheca <code>IMG_20230320_171158969.jpg</code>",
+    "dubbio": "L'anno non è sul manifesto: viene dal pannello delle foto di scena"
+  }
+}
