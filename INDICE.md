@@ -120,8 +120,8 @@ piccolo Ale» del 2005.
 ## Topi d'Albergo (2006)
 
 Locandina reperita in due facciate, a buona risoluzione:
-`locandine/2006-01_topi-dalbergo_fronte.jpg` (fondo giallo, con gli
-inserzionisti) e `locandine/2006-01_topi-dalbergo_retro.jpg` (cast e crediti).
+`locandine/2006-01_topi-dalbergo_fronte.jpg` (fondo giallo, con cast
+e crediti) e `locandine/2006-01_topi-dalbergo_retro.jpg` (inserzionisti).
 Colma il n. 12 della tabella, che era senza data e senza locandina.
 
 - «Una produzione "Oratorio San Faustino" Gravellona Lomellina — La Compagnia
